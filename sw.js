@@ -1,7 +1,7 @@
 // Service worker : permet d'utiliser l'application sans réseau.
 // Stratégie : réseau d'abord (pour recevoir les mises à jour), cache en secours.
 // Augmenter VERSION à chaque modification des fichiers pour renouveler le cache.
-const VERSION = 'releve-ed7-v63';
+const VERSION = 'releve-ed7-v64';
 const FICHIERS = [
   './', './index.html', './accueil.html', './manifest.json',
   './compteurs-ed7_v1.json', './releves-ed7_v1.chiffre.json', './modele-export-teepee_v1.json',
