@@ -58,32 +58,29 @@ h1 small{display:block;font-weight:500;font-size:12px;opacity:.8;letter-spacing:
 #admin.on{display:block}
 #admin .a-fond{position:absolute;inset:0;background:rgba(5,10,25,.45)}
 #admin .a-pan{position:absolute;top:64px;right:14px;width:min(430px,calc(100vw - 28px));max-height:calc(100vh - 80px);overflow:auto;border-radius:24px;padding:18px;color:#fff;background:radial-gradient(circle at 80% -10%,#1d4a8a,#0a1226 70%);border:1px solid rgba(255,255,255,.2);box-shadow:0 18px 50px rgba(0,0,0,.5)}
-#admin .a-haut{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:6px}
-#admin .a-haut b{display:block;font-size:18px}#admin .a-haut small{font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.65}
-#admin .a-bt{display:flex;gap:8px}
-#admin .a-bt button{white-space:nowrap;height:38px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font-size:14px;font-weight:600}
-#admin .a-bt button.ico{width:38px;padding:0}
-#admin .a-sec{margin:14px 2px 8px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
+#admin .a-haut,#dlgSauv .a-haut{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:6px}
+#admin .a-haut b,#dlgSauv .a-haut b{display:block;font-size:18px}#admin .a-haut small,#dlgSauv .a-haut small{font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.65}
+#admin .a-bt,#dlgSauv .a-bt{display:flex;gap:8px}
+#admin .a-bt button,#dlgSauv .a-bt button{white-space:nowrap;height:38px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font-size:14px;font-weight:600}
+#admin .a-bt button.ico,#dlgSauv .a-bt button.ico{width:38px;padding:0}
+#admin .a-sec,#dlgSauv .a-sec{margin:14px 2px 8px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
 #admin .a-l{display:block;font-size:12px;opacity:.9;margin-bottom:8px}
 #admin .a-l select,#admin .a-l input{display:block;width:100%;height:44px;margin-top:4px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);color:#fff;padding:0 16px;font-size:16px}
 #admin option{color:#000}
 #admin .a-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-#admin .a-info{font-size:13px;opacity:.8;margin:2px 4px 4px}
+#admin .a-info,#dlgSauv .a-info{font-size:13px;opacity:.8;margin:2px 4px 4px}
 #admin .a-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-#admin .a-btns button{border-radius:20px;border:1px solid rgba(255,255,255,.22);background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.03));color:#fff;padding:14px;text-align:left}
-#admin .a-btns button b{display:block;font-size:17px}#admin .a-btns button small{display:block;font-size:12px;opacity:.7;margin-top:3px}
+#admin .a-btns button,#dlgSauv .s-btns button{border-radius:20px;border:1px solid rgba(255,255,255,.22);background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.03));color:#fff;padding:14px;text-align:left}
+#admin .a-btns button b,#dlgSauv .s-btns button b{display:block;font-size:17px}#admin .a-btns button small,#dlgSauv .s-btns button small{display:block;font-size:12px;opacity:.7;margin-top:3px}
 #admin .a-btns button.large{grid-column:1/3;background:linear-gradient(135deg,#ffb23f,#f08a00);color:#1b1200;border-color:transparent}
 #admin .a-btns button.large small{opacity:.8}
 #admin .a-pied{margin:12px 4px 0;font-size:12px;opacity:.6}
-#dlgSauv{border:0;border-radius:14px;padding:18px;max-width:460px;width:92%}
-#dlgSauv::backdrop{background:rgba(0,0,0,.45)}
-#dlgSauv h2{margin:0 0 10px;font-size:18px}
-#dlgSauv .st{font-size:15px;margin:4px 0}
-#dlgSauv .cp{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid var(--line);padding:8px 0;font-size:15px}
-#dlgSauv .acts button small{display:block;font-size:12px;font-weight:400;color:var(--mute);white-space:normal;line-height:1.25;margin-top:2px}
-#dlgSauv .acts button{height:auto;min-height:40px;padding:8px 12px;text-align:left}
-#dlgSauv button{height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;padding:0 12px;font-size:15px}
-#dlgSauv .acts{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+#dlgSauv{border:1px solid rgba(255,255,255,.2);border-radius:24px;padding:18px;width:min(430px,calc(100vw - 28px));max-width:none;max-height:calc(100vh - 80px);overflow:auto;color:#fff;background:radial-gradient(circle at 80% -10%,#1d4a8a,#0a1226 70%);box-shadow:0 18px 50px rgba(0,0,0,.5)}
+#dlgSauv::backdrop{background:rgba(5,10,25,.45)}
+#dlgSauv .s-etat{font-size:13px;opacity:.85;margin:4px 2px}
+#dlgSauv .s-btns{display:grid;gap:10px}
+#dlgSauv .cp{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid rgba(255,255,255,.14);padding:8px 2px;font-size:14px}
+#dlgSauv .cp button{height:34px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;padding:0 14px;font-size:13px;font-weight:600}
 .conso{display:none}
 .prog{display:flex;justify-content:space-between;font-size:14px;margin-top:10px}
 .bar{height:6px;background:rgba(255,255,255,.25);border-radius:6px;overflow:hidden;margin:3px 0 6px}
@@ -257,15 +254,15 @@ td:first-child{font-weight:700}
   </div>
 </div>
 <dialog id="dlgSauv">
-  <h2>💾 Sauvegarde</h2>
-  <div class="st" id="sauvEtat"></div>
-  <div class="st" id="sauvCo"></div>
-  <p class="st" style="color:var(--mute)">Chaque saisie est enregistrée sur la tablette à l'instant, sans réseau. Des copies de sécurité sont aussi gardées automatiquement.</p>
+  <div class="a-haut" tabindex="-1" autofocus style="outline:none"><div><b>Sauvegarde</b><small>Copies de sécurité</small></div><div class="a-bt"><button id="sauvFermer" type="button" class="ico" aria-label="Fermer">✕</button></div></div>
+  <div class="s-etat" id="sauvEtat"></div>
+  <div class="s-etat" id="sauvCo"></div>
+  <div class="a-info">Chaque saisie est enregistrée sur la tablette à l'instant, sans réseau. Des copies de sécurité sont aussi gardées automatiquement.</div>
   <div id="sauvCopies"></div>
-  <div class="acts">
-    <button id="sauvExport" type="button">⬇ Enregistrer une copie sur l'appareil<small>Crée un fichier de ta saisie (valeurs, notes, photos), à garder en secours.</small></button>
-    <button id="sauvImport" type="button">⬆ Reprendre une copie enregistrée<small>Remet dans l'appli un fichier créé avec le bouton ci-dessus, par exemple sur une autre tablette.</small></button>
-    <button id="sauvFermer" type="button">Fermer</button>
+  <div class="a-sec">Copie de secours</div>
+  <div class="s-btns">
+    <button id="sauvExport" type="button"><b>Enregistrer une copie</b><small>Fichier de ta saisie (valeurs, notes, photos), à garder en secours</small></button>
+    <button id="sauvImport" type="button"><b>Reprendre une copie</b><small>Remet dans l'appli un fichier créé ici, par exemple sur une autre tablette</small></button>
   </div>
   <input type="file" id="sauvFichier" accept=".json,application/json" hidden>
 </dialog>
@@ -1180,7 +1177,7 @@ function ouvrirSauv(){
   const co = Number(localStorage.getItem(KEY_CO));
   document.getElementById('sauvCo').textContent = 'Dernière connexion à internet : ' + (co ? heure(co) : 'inconnue');
   const l = lireCopies(), z = document.getElementById('sauvCopies');
-  z.innerHTML = l.length ? '<div class="st"><b>Copies de sécurité</b></div>' : '';
+  z.innerHTML = l.length ? '<div class="a-sec">Copies de sécurité</div>' : '';
   l.forEach((c, k) => { const d = document.createElement('div'); d.className = 'cp'; d.innerHTML = '<span>' + esc(heure(c.t)) + ' · ' + c.n + ' valeur(s)</span><button type="button">Restaurer</button>'; d.querySelector('button').onclick = () => restaurer(c.data, 'la copie de ' + heure(c.t)); z.appendChild(d); });
   dlg.showModal();
   const r = document.getElementById('btnSauv').getBoundingClientRect();
