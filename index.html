@@ -218,7 +218,7 @@ td:first-child{font-weight:700}
 </div>
 <main>
   <p class="count" id="count"></p>
-  <div id="histVerr" hidden style="margin:10px 12px;padding:10px 14px;border-radius:12px;background:#fff4cf;color:#6b4a00;font-size:14px">Historique verrouillé sur cet appareil : un administrateur doit se connecter une fois avec son mot de passe.</div>
+  <div id="histVerr" hidden style="margin:10px 12px;padding:10px 14px;border-radius:12px;background:#fff4cf;color:#6b4a00;font-size:14px">Historique verrouillé sur cet appareil : un administrateur ou un visiteur doit se connecter une fois avec son mot de passe.</div>
   <div id="cloBar" hidden>
     <div><b>🔒 Ronde clôturée</b><small id="cloInfo"></small></div>
     <div class="clo-b"><button id="cloPartager" type="button">Partager</button><button id="cloTelech" type="button">Télécharger</button><button id="cloRouvrir" type="button" hidden>Rouvrir</button></div>
@@ -1100,10 +1100,10 @@ setTimeout(async () => {
 let role = null;
 function appliquerRole(r){
   role = r; document.getElementById('accueil').style.display = r ? 'none' : 'block';
-  document.getElementById('btnAdmin').hidden = r !== 'admin';
-  try { document.getElementById('adminNom').textContent = r === 'admin' ? (sessionStorage.getItem('releve-ed7-nom') || '') : ''; } catch(e){}
+  document.getElementById('btnAdmin').hidden = r !== 'admin' && r !== 'visiteur';
+  try { document.getElementById('adminNom').textContent = (r === 'admin' || r === 'visiteur') ? (sessionStorage.getItem('releve-ed7-nom') || '') : ''; } catch(e){}
   majCloture();
-  if (r === 'admin' && compteurs.length) chargerHistorique().then(() => { initDate(); afficher(); });
+  if ((r === 'admin' || r === 'visiteur') && compteurs.length) chargerHistorique().then(() => { initDate(); afficher(); });
 }
 window.addEventListener('message', e => { if (e.data && e.data.accueil) appliquerRole(e.data.accueil); });
 try { const r = sessionStorage.getItem('releve-ed7-role'); if (r) appliquerRole(r); } catch(e){}
