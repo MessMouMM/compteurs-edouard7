@@ -1244,7 +1244,16 @@ fetch('compteurs-ed7_v1.json').then(r => r.json())
   .catch(() => { zone.textContent = 'Impossible de charger les données.'; });
 
 // Mode hors ligne et stockage durable
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+if ('serviceWorker' in navigator){
+  const avait = !!navigator.serviceWorker.controller; let recharge = false;
+  // Nouvelle version prête : la page se recharge toute seule (sauf pendant une saisie, la saisie est déjà enregistrée)
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    const a = document.activeElement;
+    if (!avait || recharge || (a && /^(INPUT|TEXTAREA)$/.test(a.tagName))) return;
+    recharge = true; location.reload();
+  });
+  navigator.serviceWorker.register('sw.js', {updateViaCache: 'none'}).catch(() => {});
+}
 if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
 </script>
 </body>
