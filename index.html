@@ -337,7 +337,7 @@ function majSauvegarde(ok){
   const aucune = !nbSaisies(brouillon) && !nbNotes();
   const etat = ok === false ? 'err' : 'ok';
   b.className = 'sy-' + etat;
-  const t = etat === 'err' ? 'Non enregistré' : 'Enregistré' + (!aucune && brouillon.maj ? ' ' + heure(brouillon.maj).slice(-5) : '');
+  const t = etat === 'err' ? 'Non enregistré' : 'Enregistré';
   b.innerHTML = ICO[etat] + '<span>' + t + '</span>';
 }
 
