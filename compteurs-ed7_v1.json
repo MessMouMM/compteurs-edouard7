@@ -1,0 +1,2368 @@
+[
+ {
+  "nom": "Compteur électrique N°3 EDF Bât. C2",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Pointe 120",
+    "colonne_teepee": "BE"
+   },
+   {
+    "libelle": "HPH 121",
+    "colonne_teepee": "BF"
+   },
+   {
+    "libelle": "HCH 122",
+    "colonne_teepee": "BG"
+   },
+   {
+    "libelle": "HPE 123",
+    "colonne_teepee": "BH"
+   },
+   {
+    "libelle": "HCE 124",
+    "colonne_teepee": "BI"
+   }
+  ],
+  "id": "compteur-electrique-n3-edf-bat-c2",
+  "numero": "3",
+  "zone": "Bât. C2",
+  "local": "Local comptage électrique BAT C (LTC-C.01), niveau -2"
+ },
+ {
+  "nom": "Compteur électrique N°4 EDF Bât. C1",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Pointe 120",
+    "colonne_teepee": "BJ"
+   },
+   {
+    "libelle": "HPH 121",
+    "colonne_teepee": "BK"
+   },
+   {
+    "libelle": "HCH 122",
+    "colonne_teepee": "BL"
+   },
+   {
+    "libelle": "HPE 123",
+    "colonne_teepee": "BM"
+   },
+   {
+    "libelle": "HCE 124",
+    "colonne_teepee": "BN"
+   }
+  ],
+  "id": "compteur-electrique-n4-edf-bat-c1",
+  "numero": "4",
+  "zone": "Bât. C1",
+  "local": "Local comptage électrique BAT C (LTC-C.01), niveau -2"
+ },
+ {
+  "nom": "Compteur électrique N°5 EDF Bât. D",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Pointe 120",
+    "colonne_teepee": "BU"
+   },
+   {
+    "libelle": "HPH 121",
+    "colonne_teepee": "BV"
+   },
+   {
+    "libelle": "HCH 122",
+    "colonne_teepee": "BW"
+   },
+   {
+    "libelle": "HPE 123",
+    "colonne_teepee": "BX"
+   },
+   {
+    "libelle": "HCE 124",
+    "colonne_teepee": "BY"
+   }
+  ],
+  "id": "compteur-electrique-n5-edf-bat-d",
+  "numero": "5",
+  "zone": "Bât. D",
+  "local": "Local comptage électrique BAT D (LTE-D.01), niveau -1"
+ },
+ {
+  "nom": "Compteur Eau N°6 EV/Parc de stationnement",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "BO"
+   }
+  ],
+  "id": "compteur-eau-n6-ev-parc-de-stationnement",
+  "numero": "6",
+  "zone": "Bât. D",
+  "local": "Local égout bât. D (LTBE-SG.03-S2), niveau -2"
+ },
+ {
+  "nom": "Compteur Eau N°7 EV/Services Généraux",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "BP"
+   }
+  ],
+  "id": "compteur-eau-n7-ev-services-generaux",
+  "numero": "7",
+  "zone": "Bât. D",
+  "local": "Local égout bât. D (LTBE-SG.03-S2), niveau -2"
+ },
+ {
+  "nom": "Compteur Eau N°8 EV/Bureaux",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "BQ"
+   }
+  ],
+  "id": "compteur-eau-n8-ev-bureaux",
+  "numero": "8",
+  "zone": "Bât. D",
+  "local": "Local égout bât. D (LTBE-SG.03-S2), niveau -2"
+ },
+ {
+  "nom": "Compteur Eau N°9 EV/Activités",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "BR"
+   }
+  ],
+  "id": "compteur-eau-n9-ev-activites",
+  "numero": "9",
+  "zone": "Bât. D",
+  "local": "Local égout bât. D (LTBE-SG.03-S2), niveau -2"
+ },
+ {
+  "nom": "Compteur Eau N°10 Sprinkler",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "BS"
+   }
+  ],
+  "id": "compteur-eau-n10-sprinkler",
+  "numero": "10",
+  "zone": "Bât. D",
+  "local": "Local égout bât. D (LTBE-SG.03-S2), niveau -2"
+ },
+ {
+  "nom": "Compteur Eau N°11 RIA",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "BT"
+   }
+  ],
+  "id": "compteur-eau-n11-ria",
+  "numero": "11",
+  "zone": "Bât. D",
+  "local": "Local égout bât. D (LTBE-SG.03-S2), niveau -2"
+ },
+ {
+  "nom": "Compteur énergie EC N°12 Circuit Secondaire CPCU QA",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "M"
+   }
+  ],
+  "id": "compteur-energie-ec-n12-circuit-secondaire-cpcu-qa",
+  "numero": "12",
+  "zone": "Local CPCU QA",
+  "local": "Local CPCU QA, niveau -2"
+ },
+ {
+  "nom": "Compteur Eau N°12bis Circuit Secondaire CPCU QA",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "N"
+   }
+  ],
+  "id": "compteur-eau-n12bis-circuit-secondaire-cpcu-qa",
+  "numero": "12bis",
+  "zone": "Local CPCU QA",
+  "local": "Local CPCU QA, niveau -2"
+ },
+ {
+  "nom": "Compteur Eau N°13 Circuit Primaire CPCU QA / Condensats",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "O"
+   }
+  ],
+  "id": "compteur-eau-n13-circuit-primaire-cpcu-qa-condensats",
+  "numero": "13",
+  "zone": "Local CPCU QA",
+  "local": "Local CPCU QA, niveau -2"
+ },
+ {
+  "nom": "Compteur Eau N°14 Appoint Réseau EC",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "P"
+   }
+  ],
+  "id": "compteur-eau-n14-appoint-reseau-ec",
+  "numero": "14",
+  "zone": "Local CPCU QA",
+  "local": "Local CPCU QA, niveau -2"
+ },
+ {
+  "nom": "Compteur Eau N°15 Appoint Réseau ECS Indigo et RIE",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "Q"
+   }
+  ],
+  "id": "compteur-eau-n15-appoint-reseau-ecs-indigo-et-rie",
+  "numero": "15",
+  "zone": "Local CPCU QA",
+  "local": "Local CPCU QA, niveau -2"
+ },
+ {
+  "nom": "Compteur énergie EG N°16 Général froid Circuit Secondaire",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "R"
+   }
+  ],
+  "id": "compteur-energie-eg-n16-general-froid-circuit-secondaire",
+  "numero": "16",
+  "zone": "Local Fraîcheur de Paris",
+  "local": "Local Fraîcheur de Paris, niveau -2"
+ },
+ {
+  "nom": "Compteur Eau N°16bis Général froid Circuit Secondaire",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "S"
+   }
+  ],
+  "id": "compteur-eau-n16bis-general-froid-circuit-secondaire",
+  "numero": "16bis",
+  "zone": "Local Fraîcheur de Paris",
+  "local": "Local Fraîcheur de Paris, niveau -2"
+ },
+ {
+  "nom": "Compteur énergie EG N°17 Général froid Circuit Primaire",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "T"
+   }
+  ],
+  "id": "compteur-energie-eg-n17-general-froid-circuit-primaire",
+  "numero": "17",
+  "zone": "Local Fraîcheur de Paris",
+  "local": "Local Fraîcheur de Paris, niveau -2"
+ },
+ {
+  "nom": "Compteur Eau N°18 Maintien de pression Réseau EG",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "U"
+   }
+  ],
+  "id": "compteur-eau-n18-maintien-de-pression-reseau-eg",
+  "numero": "18",
+  "zone": "Local Fraîcheur de Paris",
+  "local": "Local Fraîcheur de Paris, niveau -2"
+ },
+ {
+  "nom": "Compteur Eau N°19 Maintien de pression Réseau EG",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "V"
+   }
+  ],
+  "id": "compteur-eau-n19-maintien-de-pression-reseau-eg",
+  "numero": "19",
+  "zone": "Local Fraîcheur de Paris",
+  "local": "Local Fraîcheur de Paris, niveau -2"
+ },
+ {
+  "nom": "Compteur électrique PAC Condenseur EC",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "W"
+   }
+  ],
+  "id": "compteur-electrique-pac-condenseur-ec",
+  "numero": null,
+  "zone": "Local Fraîcheur de Paris",
+  "local": "Local Fraîcheur de Paris (PAC QA), niveau -2"
+ },
+ {
+  "nom": "Compteur électrique PAC Evaporateur EG",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "X"
+   }
+  ],
+  "id": "compteur-electrique-pac-evaporateur-eg",
+  "numero": null,
+  "zone": "Local Fraîcheur de Paris",
+  "local": "Local Fraîcheur de Paris (PAC QA), niveau -2"
+ },
+ {
+  "nom": "Compteur électrique PAC Embarqué",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "Y"
+   }
+  ],
+  "id": "compteur-electrique-pac-embarque",
+  "numero": null,
+  "zone": "Local Fraîcheur de Paris",
+  "local": "Local Fraîcheur de Paris (PAC QA), niveau -2"
+ },
+ {
+  "nom": "Compteur énergie EC PAC Production énergie Chaud",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "Z"
+   }
+  ],
+  "id": "compteur-energie-ec-pac-production-energie-chaud",
+  "numero": null,
+  "zone": "Local Fraîcheur de Paris",
+  "local": "Local Fraîcheur de Paris (PAC QA), niveau -2"
+ },
+ {
+  "nom": "Compteur énergie EG PAC Production énergie Froid",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "AA"
+   }
+  ],
+  "id": "compteur-energie-eg-pac-production-energie-froid",
+  "numero": null,
+  "zone": "Local Fraîcheur de Paris",
+  "local": "Local Fraîcheur de Paris (PAC QA), niveau -2"
+ },
+ {
+  "nom": "Compteur électrique N°20 Général Elec Actif",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Pointe 220",
+    "colonne_teepee": "AB"
+   },
+   {
+    "libelle": "HPH 221",
+    "colonne_teepee": "AC"
+   },
+   {
+    "libelle": "HCH 222",
+    "colonne_teepee": "AD"
+   },
+   {
+    "libelle": "HPE 223",
+    "colonne_teepee": "AE"
+   },
+   {
+    "libelle": "HCE 224",
+    "colonne_teepee": "AF"
+   }
+  ],
+  "id": "compteur-electrique-n20-general-elec-actif",
+  "numero": "20",
+  "zone": "Poste livraison SG",
+  "local": "Poste de livraison services généraux, niveau -2"
+ },
+ {
+  "nom": "Compteur électrique N°21 Désenfumage RIE",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "AG"
+   }
+  ],
+  "id": "compteur-electrique-n21-desenfumage-rie",
+  "numero": "21",
+  "zone": "Poste livraison SG",
+  "local": "Poste de livraison Services Généraux, TGBT (LTE-SG 01), niveau -2"
+ },
+ {
+  "nom": "Compteur électrique N°22 Désenfumage Bureaux",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "AH"
+   }
+  ],
+  "id": "compteur-electrique-n22-desenfumage-bureaux",
+  "numero": "22",
+  "zone": "Poste livraison SG",
+  "local": "Poste de livraison Services Généraux, TGBT (LTE-SG 01), niveau -2"
+ },
+ {
+  "nom": "Compteur électrique N°23 Climespace",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "AI"
+   }
+  ],
+  "id": "compteur-electrique-n23-climespace",
+  "numero": "23",
+  "zone": "Poste livraison SG",
+  "local": "Poste de livraison Services Généraux, TGBT (LTE-SG 01), niveau -2"
+ },
+ {
+  "nom": "Compteur électrique N°24 Désenfumage Archives",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "AJ"
+   }
+  ],
+  "id": "compteur-electrique-n24-desenfumage-archives",
+  "numero": "24",
+  "zone": "Poste livraison SG",
+  "local": "Poste de livraison Services Généraux, TGBT (LTE-SG 01), niveau -2"
+ },
+ {
+  "nom": "Compteur électrique N°25 Désenfumage Centre de Conférence",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "AK"
+   }
+  ],
+  "id": "compteur-electrique-n25-desenfumage-centre-de-conference",
+  "numero": "25",
+  "zone": "Poste livraison SG",
+  "local": "Poste de livraison Services Généraux, TGBT (LTE-SG 01), niveau -2"
+ },
+ {
+  "nom": "Compteur électrique N°26 Auxiliaire GE",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "AL"
+   }
+  ],
+  "id": "compteur-electrique-n26-auxiliaire-ge",
+  "numero": "26",
+  "zone": "Poste livraison SG",
+  "local": "Poste de livraison Services Généraux, TGBT (LTE-SG 01), niveau -2"
+ },
+ {
+  "nom": "Compteur électrique N°27 Désenfumage CORAN SHOP",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "AM"
+   }
+  ],
+  "id": "compteur-electrique-n27-desenfumage-coran-shop",
+  "numero": "27",
+  "zone": "Activité - Coran Shop",
+  "local": "Poste de livraison Services Généraux, TGBT (LTE-SG 01), niveau -2",
+  "plus_tard": true
+ },
+ {
+  "nom": "Compteur électrique N°28 Désenfumage ZARA",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "AN"
+   }
+  ],
+  "id": "compteur-electrique-n28-desenfumage-zara",
+  "numero": "28",
+  "zone": "Activité - BYD",
+  "local": "Chez BYD (emplacement exact à préciser)",
+  "a_confirmer": true,
+  "plus_tard": true
+ },
+ {
+  "nom": "Compteur électrique N°29 Ascenseurs B6",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "AO"
+   }
+  ],
+  "id": "compteur-electrique-n29-ascenseurs-b6",
+  "numero": "29",
+  "zone": "Poste livraison SG",
+  "local": "Poste de livraison Services Généraux, TGBT (LTE-SG 01), niveau -2",
+  "a_confirmer": true
+ },
+ {
+  "nom": "Compteur électrique N°30 EDF Bât. F",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Pointe 120",
+    "colonne_teepee": "AP"
+   },
+   {
+    "libelle": "HPH 121",
+    "colonne_teepee": "AQ"
+   },
+   {
+    "libelle": "HCH 122",
+    "colonne_teepee": "AR"
+   },
+   {
+    "libelle": "HPE 123",
+    "colonne_teepee": "AS"
+   },
+   {
+    "libelle": "HCE 124",
+    "colonne_teepee": "AT"
+   }
+  ],
+  "id": "compteur-electrique-n30-edf-bat-f",
+  "numero": "30",
+  "zone": "Bât. F",
+  "local": "Local comptage Bât. F, niveau -2"
+ },
+ {
+  "nom": "Compteur électrique N°31 EDF Bât. B2",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Pointe 120",
+    "colonne_teepee": "AU"
+   },
+   {
+    "libelle": "HPH 121",
+    "colonne_teepee": "AV"
+   },
+   {
+    "libelle": "HCH 122",
+    "colonne_teepee": "AW"
+   },
+   {
+    "libelle": "HPE 123",
+    "colonne_teepee": "AX"
+   },
+   {
+    "libelle": "HCE 124",
+    "colonne_teepee": "AY"
+   }
+  ],
+  "id": "compteur-electrique-n31-edf-bat-b2",
+  "numero": "31",
+  "zone": "Bât. B2",
+  "local": "Local comptage électrique bât. B2 (LTE-B2.01)"
+ },
+ {
+  "nom": "Compteur électrique N°32 EDF Bât. B1",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Pointe 120",
+    "colonne_teepee": "AZ"
+   },
+   {
+    "libelle": "HPH 121",
+    "colonne_teepee": "BA"
+   },
+   {
+    "libelle": "HCH 122",
+    "colonne_teepee": "BB"
+   },
+   {
+    "libelle": "HPE 123",
+    "colonne_teepee": "BC"
+   },
+   {
+    "libelle": "HCE 124",
+    "colonne_teepee": "BD"
+   }
+  ],
+  "id": "compteur-electrique-n32-edf-bat-b1",
+  "numero": "32",
+  "zone": "Bât. B1",
+  "local": "Local comptage électrique bât. B2 (LTE-B2.01)"
+ },
+ {
+  "nom": "Compteur électrique N°33 Général Elec Actif",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Pointe 120",
+    "colonne_teepee": "CJ"
+   },
+   {
+    "libelle": "HPH 121",
+    "colonne_teepee": "CK"
+   },
+   {
+    "libelle": "HCH 122",
+    "colonne_teepee": "CL"
+   },
+   {
+    "libelle": "HPE 123",
+    "colonne_teepee": "CM"
+   },
+   {
+    "libelle": "HCE 124",
+    "colonne_teepee": "CN"
+   }
+  ],
+  "id": "compteur-electrique-n33-general-elec-actif",
+  "numero": "33",
+  "zone": "RIE",
+  "local": "Poste de livraison RIE EDF (LTE-R.01), niveau -4"
+ },
+ {
+  "nom": "Compteur électrique N°47 EDF Bât. A",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Pointe 120",
+    "colonne_teepee": "CE"
+   },
+   {
+    "libelle": "HPH 121",
+    "colonne_teepee": "CF"
+   },
+   {
+    "libelle": "HCH 122",
+    "colonne_teepee": "CG"
+   },
+   {
+    "libelle": "HPE 123",
+    "colonne_teepee": "CH"
+   },
+   {
+    "libelle": "HCE 124",
+    "colonne_teepee": "CI"
+   }
+  ],
+  "id": "compteur-electrique-n47-edf-bat-a",
+  "numero": "47",
+  "zone": "Bât. A",
+  "local": "Local comptage électricité BAT A (LTE A.01), niveau R-4"
+ },
+ {
+  "nom": "Compteur Eau N°48 Secours Théâtre",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "BZ"
+   }
+  ],
+  "id": "compteur-eau-n48-secours-theatre",
+  "numero": "48",
+  "zone": "Activité - Théâtre",
+  "local": "Local égouts (C1-S3.10.1), niveau -3",
+  "plus_tard": true
+ },
+ {
+  "nom": "Compteur Eau N°49 Borne Incendie",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "CA"
+   }
+  ],
+  "id": "compteur-eau-n49-borne-incendie",
+  "numero": "49",
+  "zone": "Local égouts -3",
+  "local": "Local égouts (C1-S3.10.1), niveau -3"
+ },
+ {
+  "nom": "Compteur Eau N°50 RIA Théâtre",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "CB"
+   }
+  ],
+  "id": "compteur-eau-n50-ria-theatre",
+  "numero": "50",
+  "zone": "Activité - Théâtre",
+  "local": "Local égouts (C1-S3.10.1), niveau -3",
+  "plus_tard": true
+ },
+ {
+  "nom": "Compteur Eau N°51 INDIGO",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "CC"
+   }
+  ],
+  "id": "compteur-eau-n51-indigo",
+  "numero": "51",
+  "zone": "Local égouts -3",
+  "local": "Local égouts (C1-S3.10.1), niveau -3"
+ },
+ {
+  "nom": "Compteur électrique N°52 S2 TGS SG 01 - Tableau Général BT Sécurité QA",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "E"
+   }
+  ],
+  "id": "compteur-electrique-n52-s2-tgs-sg-01-tableau-general-bt-securite-qa",
+  "numero": "52",
+  "zone": "Groupe électrogène",
+  "local": "Local groupe électrogène, TGBT GE S2, niveau -2"
+ },
+ {
+  "nom": "Compteur électrique N°53 E0 TD SG D - Tableau Services Généraux Bât. D",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "F"
+   }
+  ],
+  "id": "compteur-electrique-n53-e0-td-sg-d-tableau-services-generaux-bat-d",
+  "numero": "53",
+  "zone": "Groupe électrogène",
+  "local": "Local groupe électrogène, TGBT GE S2, niveau -2"
+ },
+ {
+  "nom": "Compteur électrique N°54 E0 TD SG E1 - Bâtiment E1",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "G"
+   }
+  ],
+  "id": "compteur-electrique-n54-e0-td-sg-e1-batiment-e1",
+  "numero": "54",
+  "zone": "Groupe électrogène",
+  "local": "Local groupe électrogène, TGBT GE S2, niveau -2"
+ },
+ {
+  "nom": "Compteur électrique N°55 E0 TD SG E2 - Bâtiment E2",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "H"
+   }
+  ],
+  "id": "compteur-electrique-n55-e0-td-sg-e2-batiment-e2",
+  "numero": "55",
+  "zone": "Groupe électrogène",
+  "local": "Local groupe électrogène, TGBT GE S2, niveau -2"
+ },
+ {
+  "nom": "Compteur électrique N°56 E0 TD SG F - Bâtiment F",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "I"
+   }
+  ],
+  "id": "compteur-electrique-n56-e0-td-sg-f-batiment-f",
+  "numero": "56",
+  "zone": "Groupe électrogène",
+  "local": "Local groupe électrogène, TGBT GE S2, niveau -2"
+ },
+ {
+  "nom": "Compteur électrique N°57 E2B TNR R01 - Tableau Général BT RIE",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "J"
+   }
+  ],
+  "id": "compteur-electrique-n57-e2b-tnr-r01-tableau-general-bt-rie",
+  "numero": "57",
+  "zone": "Groupe électrogène",
+  "local": "Local groupe électrogène, TGBT GE S2, niveau -2"
+ },
+ {
+  "nom": "Compteur électrique N°58 S2 TNR R01 - Tableau Général BT Résidence",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "K"
+   }
+  ],
+  "id": "compteur-electrique-n58-s2-tnr-r01-tableau-general-bt-residence",
+  "numero": "58",
+  "zone": "Groupe électrogène",
+  "local": "Local groupe électrogène, TGBT GE S2, niveau -2"
+ },
+ {
+  "nom": "Compteur électrique N°59 S2 TNR SG 01 - Tableau Général BT Normal QA",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "L"
+   }
+  ],
+  "id": "compteur-electrique-n59-s2-tnr-sg-01-tableau-general-bt-normal-qa",
+  "numero": "59",
+  "zone": "Groupe électrogène",
+  "local": "Local groupe électrogène, TGBT GE S2, niveau -2"
+ },
+ {
+  "nom": "Compteur électrique N°77 EDF Bât. E1",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Pointe 120",
+    "colonne_teepee": "CO"
+   },
+   {
+    "libelle": "HPH 121",
+    "colonne_teepee": "CP"
+   },
+   {
+    "libelle": "HCH 122",
+    "colonne_teepee": "CQ"
+   },
+   {
+    "libelle": "HPE 123",
+    "colonne_teepee": "CR"
+   },
+   {
+    "libelle": "HCE 124",
+    "colonne_teepee": "CS"
+   }
+  ],
+  "id": "compteur-electrique-n77-edf-bat-e1",
+  "numero": "77",
+  "zone": "Bât. E1",
+  "local": "Local comptage électricité Bât. E (LTE-E.01), niveau -2"
+ },
+ {
+  "nom": "Compteur électrique N°78 EDF Bât. E2",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Pointe 120",
+    "colonne_teepee": "CT"
+   },
+   {
+    "libelle": "HPH 121",
+    "colonne_teepee": "CU"
+   },
+   {
+    "libelle": "HCH 122",
+    "colonne_teepee": "CV"
+   },
+   {
+    "libelle": "HPE 123",
+    "colonne_teepee": "CW"
+   },
+   {
+    "libelle": "HCE 124",
+    "colonne_teepee": "CX"
+   }
+  ],
+  "id": "compteur-electrique-n78-edf-bat-e2",
+  "numero": "78",
+  "zone": "Bât. E2",
+  "local": "Local comptage électricité Bât. E (LTE-E.01), niveau -2"
+ },
+ {
+  "nom": "Compteur Eau N°79 EF RIE",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "CY"
+   }
+  ],
+  "id": "compteur-eau-n79-ef-rie",
+  "numero": "79",
+  "zone": "Bât. E3",
+  "local": "BAT E3 S2 (LTBE-SG), RDC LT E3, cuve noire"
+ },
+ {
+  "nom": "Compteur électrique N°1 BASWARE / Eclairage",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "DH"
+   }
+  ],
+  "id": "compteur-electrique-n1-basware-eclairage",
+  "numero": "1",
+  "zone": "Bât. A",
+  "local": "Bât. A R+2, local technique en face de l'ascenseur"
+ },
+ {
+  "nom": "Compteur électrique N°2 BASWARE / Prise de courant",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "DI"
+   }
+  ],
+  "id": "compteur-electrique-n2-basware-prise-de-courant",
+  "numero": "2",
+  "zone": "Bât. A",
+  "local": "Bât. A R+2, local technique en face de l'ascenseur"
+ },
+ {
+  "nom": "Compteur électrique N°3 BASWARE / CVC",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "DJ"
+   }
+  ],
+  "id": "compteur-electrique-n3-basware-cvc",
+  "numero": "3",
+  "zone": "Bât. A",
+  "local": "Bât. A R+2, local technique en face de l'ascenseur"
+ },
+ {
+  "nom": "Compteur électrique N°91 EDF Bât. H2",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Pointe 120",
+    "colonne_teepee": "DS"
+   },
+   {
+    "libelle": "HPH 121",
+    "colonne_teepee": "DT"
+   },
+   {
+    "libelle": "HCH 122",
+    "colonne_teepee": "DU"
+   },
+   {
+    "libelle": "HPE 123",
+    "colonne_teepee": "DV"
+   },
+   {
+    "libelle": "HCE 124",
+    "colonne_teepee": "DW"
+   }
+  ],
+  "id": "compteur-electrique-n91-edf-bat-h2",
+  "numero": "91",
+  "zone": "Bât. H2",
+  "local": "Local comptage EDF BAT H2, RDC"
+ },
+ {
+  "nom": "Compteur Eau N°92 Théâtre",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "DX"
+   }
+  ],
+  "id": "compteur-eau-n92-theatre",
+  "numero": "92",
+  "zone": "Activité - Théâtre",
+  "local": "Local surpresseur bât. H2, niveau -1",
+  "plus_tard": true
+ },
+ {
+  "nom": "Compteur Eau N°93 Général EDV Logements",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "DY"
+   }
+  ],
+  "id": "compteur-eau-n93-general-edv-logements",
+  "numero": "93",
+  "zone": "Bât. H2",
+  "local": "Local surpresseur bât. H2, niveau -1"
+ },
+ {
+  "nom": "Compteur Eau Pompes Exhaures Parking INDIGO",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "DZ"
+   }
+  ],
+  "id": "compteur-eau-pompes-exhaures-parking-indigo",
+  "numero": null,
+  "zone": "Parking Q Park",
+  "local": "Pompes exhaures parking Q Park, niveau -7, local technique de relevage"
+ },
+ {
+  "nom": "Compteur électrique N°99 EDF Bât. H3",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "DK"
+   }
+  ],
+  "id": "compteur-electrique-n99-edf-bat-h3",
+  "numero": "99",
+  "zone": "Bât. H3",
+  "local": "Local technique BAT H3 (LTC H3.1.E0)"
+ },
+ {
+  "nom": "Compteur électrique N°100 EDF Bât. H1",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Pointe 120",
+    "colonne_teepee": "DL"
+   },
+   {
+    "libelle": "HPH 121",
+    "colonne_teepee": "DM"
+   },
+   {
+    "libelle": "HCH 122",
+    "colonne_teepee": "DN"
+   },
+   {
+    "libelle": "HPE 123",
+    "colonne_teepee": "DO"
+   },
+   {
+    "libelle": "HCE 124",
+    "colonne_teepee": "DP"
+   }
+  ],
+  "id": "compteur-electrique-n100-edf-bat-h1",
+  "numero": "100",
+  "zone": "Bât. H1",
+  "local": "Gaine technique BAT H1, RDC"
+ },
+ {
+  "nom": "Compteur Eau N°105 Général CPCU / Condensats",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "DQ"
+   }
+  ],
+  "id": "compteur-eau-n105-general-cpcu-condensats",
+  "numero": "105",
+  "zone": "Bât. H1",
+  "local": "Bât. H1, local CPCU, niveau -1"
+ },
+ {
+  "nom": "Compteur électrique PAC ECS LOGEMENTS",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "DR"
+   }
+  ],
+  "id": "compteur-electrique-pac-ecs-logements",
+  "numero": null,
+  "zone": "Bât. H1",
+  "local": "LT CPCU bât. H1, niveau -1"
+ },
+ {
+  "nom": "Compteur électrique N°916 EDF Playground",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "CZ"
+   }
+  ],
+  "id": "compteur-electrique-n916-edf-playground",
+  "numero": "916",
+  "zone": "Bât. F - Playground",
+  "local": "Playground, BAT F, RDC"
+ },
+ {
+  "nom": "Compteur Eau N°917 Eau de Ville Playground",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "DA"
+   }
+  ],
+  "id": "compteur-eau-n917-eau-de-ville-playground",
+  "numero": "917",
+  "zone": "Bât. F - Playground",
+  "local": "Playground, BAT F, RDC"
+ },
+ {
+  "nom": "Compteur énergie EC N°918 Energie Chaud Playground",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "DB"
+   }
+  ],
+  "id": "compteur-energie-ec-n918-energie-chaud-playground",
+  "numero": "918",
+  "zone": "Bât. F - Playground",
+  "local": "Playground, BAT F, RDC"
+ },
+ {
+  "nom": "Compteur énergie EG N°919 Energie Froid Playground",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "DC"
+   }
+  ],
+  "id": "compteur-energie-eg-n919-energie-froid-playground",
+  "numero": "919",
+  "zone": "Bât. F - Playground",
+  "local": "Playground, BAT F, RDC"
+ },
+ {
+  "nom": "Compteur électrique N°920 EDF Salle de Sport",
+  "type": "electricite",
+  "unite": "kWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "DD"
+   }
+  ],
+  "id": "compteur-electrique-n920-edf-salle-de-sport",
+  "numero": "920",
+  "zone": "Bât. F - Salle de Sport",
+  "local": "Salle de Sport (MMSport), BAT F, R+1"
+ },
+ {
+  "nom": "Compteur Eau N°921 Eau de Ville Salle de Sport",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "DE"
+   }
+  ],
+  "id": "compteur-eau-n921-eau-de-ville-salle-de-sport",
+  "numero": "921",
+  "zone": "Bât. F - Salle de Sport",
+  "local": "Salle de Sport (MMSport), BAT F, R+1"
+ },
+ {
+  "nom": "Compteur énergie EC N°922 Energie Chaud Salle de Sport",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "DF"
+   }
+  ],
+  "id": "compteur-energie-ec-n922-energie-chaud-salle-de-sport",
+  "numero": "922",
+  "zone": "Bât. F - Salle de Sport",
+  "local": "Salle de Sport (MMSport), BAT F, R+1"
+ },
+ {
+  "nom": "Compteur énergie EG N°923 Energie Froid Salle de Sport",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "DG"
+   }
+  ],
+  "id": "compteur-energie-eg-n923-energie-froid-salle-de-sport",
+  "numero": "923",
+  "zone": "Bât. F - Salle de Sport",
+  "local": "Salle de Sport (MMSport), BAT F, R+1"
+ },
+ {
+  "nom": "Compteur énergie EG N°185 Energie Froid Bureaux Olympia",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "EA"
+   }
+  ],
+  "id": "compteur-energie-eg-n185-energie-froid-bureaux-olympia",
+  "numero": "185",
+  "zone": "Bât. F - Olympia",
+  "local": "Olympia (BAT F), compteur Bureau, niveau à préciser",
+  "a_confirmer": true
+ },
+ {
+  "nom": "Compteur Eau N°186 Energie Froid Bureaux Olympia",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "EB"
+   }
+  ],
+  "id": "compteur-eau-n186-energie-froid-bureaux-olympia",
+  "numero": "186",
+  "zone": "Bât. F - Olympia",
+  "local": "Olympia (BAT F), compteur Bureau, niveau à préciser",
+  "a_confirmer": true
+ },
+ {
+  "nom": "Compteur énergie EG N°187 Energie Froid Salle Olympia",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "EC"
+   }
+  ],
+  "id": "compteur-energie-eg-n187-energie-froid-salle-olympia",
+  "numero": "187",
+  "zone": "Bât. F - Olympia",
+  "local": "Olympia (BAT F), compteur Salle, niveau à préciser",
+  "a_confirmer": true
+ },
+ {
+  "nom": "Compteur Eau N°188 Energie Froid Salle Olympia",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "ED"
+   }
+  ],
+  "id": "compteur-eau-n188-energie-froid-salle-olympia",
+  "numero": "188",
+  "zone": "Bât. F - Olympia",
+  "local": "Olympia (BAT F), compteur Salle, niveau à préciser",
+  "a_confirmer": true
+ },
+ {
+  "nom": "Clim EP KROLL",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "EE"
+   }
+  ],
+  "id": "clim-ep-kroll",
+  "numero": null,
+  "zone": "Palier B5C1",
+  "local": "Local technique R+3, palier B5C1",
+  "plus_tard": true
+ },
+ {
+  "nom": "Clim EP Stream",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "EF"
+   }
+  ],
+  "id": "clim-ep-stream",
+  "numero": null,
+  "zone": "Palier B5C1",
+  "local": "Local technique R+2, palier B5C1",
+  "plus_tard": true
+ },
+ {
+  "nom": "Clim EP MonParis",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "EG"
+   }
+  ],
+  "id": "clim-ep-monparis",
+  "numero": null,
+  "zone": "MonParis",
+  "local": "Restaurant MonParis, sous le bar",
+  "plus_tard": true
+ },
+ {
+  "nom": "Clim EP Chez EDOUARD N°1 EV Sanitaires",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "EH"
+   }
+  ],
+  "id": "clim-ep-chez-edouard-n1-ev-sanitaires",
+  "numero": "1",
+  "zone": "Chez Édouard",
+  "local": "Toilettes RDC, trappe face à l'entrée",
+  "plus_tard": true
+ },
+ {
+  "nom": "Clim EP Chez EDOUARD N°2 EV LT Bac à graisse",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "EI"
+   }
+  ],
+  "id": "clim-ep-chez-edouard-n2-ev-lt-bac-a-graisse",
+  "numero": "2",
+  "zone": "Chez Édouard",
+  "local": "Derrière le bac à graisse, RDC",
+  "plus_tard": true
+ },
+ {
+  "nom": "Clim EP RIE nouveau compteur",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index",
+    "colonne_teepee": "EK"
+   }
+  ],
+  "id": "clim-ep-rie-nouveau-compteur",
+  "numero": null,
+  "zone": "RIE",
+  "local": "Nouveau compteur R+2, LT CTA RIE"
+ },
+ {
+  "nom": "Compteur énergie EC N°120 Fabrique de Style",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-120-fabrique-de-style",
+  "numero": "120",
+  "zone": "Activité - Fabrique de Style",
+  "local": "Local dans les cabines femme, niveau -1"
+ },
+ {
+  "nom": "Compteur énergie EG N°121 Fabrique de Style",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-121-fabrique-de-style",
+  "numero": "121",
+  "zone": "Activité - Fabrique de Style",
+  "local": "Local dans les cabines femme, niveau -1"
+ },
+ {
+  "nom": "Compteur Eau N°124 Fabrique de Style",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-eau-n-124-fabrique-de-style",
+  "numero": "124",
+  "zone": "Activité - Fabrique de Style",
+  "local": "Vestiaires vendeuses"
+ },
+ {
+  "nom": "Compteur énergie EC N°122 Fabrique de Style",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-122-fabrique-de-style",
+  "numero": "122",
+  "zone": "Activité - Fabrique de Style",
+  "local": "Trappe plafond fond de la réserve, niveau -1 (prendre la clé à étiquette noire « clim »)"
+ },
+ {
+  "nom": "Compteur énergie EG N°123 Fabrique de Style",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-123-fabrique-de-style",
+  "numero": "123",
+  "zone": "Activité - Fabrique de Style",
+  "local": "Trappe plafond fond de la réserve, niveau -1 (prendre la clé à étiquette noire « clim »)"
+ },
+ {
+  "nom": "Compteur énergie EC N°125 Le Tanneur",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-125-le-tanneur",
+  "numero": "125",
+  "zone": "Activité - Le Tanneur",
+  "local": "Placard face au lavabo, RDC"
+ },
+ {
+  "nom": "Compteur énergie EG N°126 Le Tanneur",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-126-le-tanneur",
+  "numero": "126",
+  "zone": "Activité - Le Tanneur",
+  "local": "Placard face au lavabo, RDC"
+ },
+ {
+  "nom": "Compteur Eau N°127 Le Tanneur",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-eau-n-127-le-tanneur",
+  "numero": "127",
+  "zone": "Activité - Le Tanneur",
+  "local": "Trappe toilettes"
+ },
+ {
+  "nom": "Compteur énergie EG N°143 Théâtre",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-143-theatre",
+  "numero": "143",
+  "zone": "Activité - Théâtre",
+  "local": "LTC C1 au -1 (appeler avant intervention)"
+ },
+ {
+  "nom": "Compteur énergie EG N°144 Théâtre",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-144-theatre",
+  "numero": "144",
+  "zone": "Activité - Théâtre",
+  "local": "LTC T2 (appeler avant intervention)"
+ },
+ {
+  "nom": "Compteur énergie EC N°145 Segafredo",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-145-segafredo",
+  "numero": "145",
+  "zone": "Activité - Segafredo",
+  "local": "Trappe faux plafond"
+ },
+ {
+  "nom": "Compteur énergie EG N°146 Segafredo",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-146-segafredo",
+  "numero": "146",
+  "zone": "Activité - Segafredo",
+  "local": "Trappe faux plafond"
+ },
+ {
+  "nom": "Compteur Eau N°147 Segafredo",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-eau-n-147-segafredo",
+  "numero": "147",
+  "zone": "Activité - Segafredo",
+  "local": "Sous évier"
+ },
+ {
+  "nom": "Compteur énergie EC N°148 Iberrail",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-148-iberrail",
+  "numero": "148",
+  "zone": "Activité - Iberrail",
+  "local": "Placard à l'entrée, à droite"
+ },
+ {
+  "nom": "Compteur énergie EG N°149 Iberrail",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-149-iberrail",
+  "numero": "149",
+  "zone": "Activité - Iberrail",
+  "local": "Placard à l'entrée, à droite"
+ },
+ {
+  "nom": "Compteur Eau N°150 Iberrail",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-eau-n-150-iberrail",
+  "numero": "150",
+  "zone": "Activité - Iberrail",
+  "local": "Placard à l'entrée, à droite"
+ },
+ {
+  "nom": "Compteur énergie EC N°128 Indigo Hôtel",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-128-indigo-hotel",
+  "numero": "128",
+  "zone": "Activité - Indigo Hôtel",
+  "local": "Local surpresseur, niveau -2"
+ },
+ {
+  "nom": "Compteur énergie EG N°129 Indigo Hôtel",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-129-indigo-hotel",
+  "numero": "129",
+  "zone": "Activité - Indigo Hôtel",
+  "local": "Local surpresseur, niveau -2"
+ },
+ {
+  "nom": "Compteur énergie EC N°131 Human Scale",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-131-human-scale",
+  "numero": "131",
+  "zone": "Activité - Human Scale",
+  "local": "Faux-plafond réserve"
+ },
+ {
+  "nom": "Compteur énergie EG N°132 Human Scale",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-132-human-scale",
+  "numero": "132",
+  "zone": "Activité - Human Scale",
+  "local": "Faux-plafond réserve"
+ },
+ {
+  "nom": "Compteur Eau N°133 Human Scale",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-eau-n-133-human-scale",
+  "numero": "133",
+  "zone": "Activité - Human Scale",
+  "local": "Trappe au sol réserve"
+ },
+ {
+  "nom": "Compteur énergie EC N°134 Loding",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-134-loding",
+  "numero": "134",
+  "zone": "Activité - Loding",
+  "local": "Réserve / stock"
+ },
+ {
+  "nom": "Compteur énergie EG N°135 Loding",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-135-loding",
+  "numero": "135",
+  "zone": "Activité - Loding",
+  "local": "Réserve / stock"
+ },
+ {
+  "nom": "Compteur Eau N°136 Loding",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-eau-n-136-loding",
+  "numero": "136",
+  "zone": "Activité - Loding",
+  "local": "Toilettes"
+ },
+ {
+  "nom": "Compteur énergie EC N°137 Volta Trucks",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-137-volta-trucks",
+  "numero": "137",
+  "zone": "Activité - Volta Trucks",
+  "local": "Faux-plafond"
+ },
+ {
+  "nom": "Compteur énergie EG N°189 Volta Trucks",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-189-volta-trucks",
+  "numero": "189",
+  "zone": "Activité - Volta Trucks",
+  "local": "Faux-plafond"
+ },
+ {
+  "nom": "Compteur Eau N°190 Volta Trucks",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-eau-n-190-volta-trucks",
+  "numero": "190",
+  "zone": "Activité - Volta Trucks",
+  "local": "Toilettes"
+ },
+ {
+  "nom": "Compteur énergie EC N°138 MonParis",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-138-monparis",
+  "numero": "138",
+  "zone": "Activité - MonParis",
+  "local": "Local CTA RDC"
+ },
+ {
+  "nom": "Compteur énergie EG N°139 MonParis",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-139-monparis",
+  "numero": "139",
+  "zone": "Activité - MonParis",
+  "local": "Local CTA RDC"
+ },
+ {
+  "nom": "Compteur Eau N°140 MonParis",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-eau-n-140-monparis",
+  "numero": "140",
+  "zone": "Activité - MonParis",
+  "local": "Local ballon d'ECS"
+ },
+ {
+  "nom": "Compteur Eau N°141 MonParis",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-eau-n-141-monparis",
+  "numero": "141",
+  "zone": "Activité - MonParis",
+  "local": "Local ballon d'ECS"
+ },
+ {
+  "nom": "Compteur Eau N°142 MonParis",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-eau-n-142-monparis",
+  "numero": "142",
+  "zone": "Activité - MonParis",
+  "local": "Local CTA RDC"
+ },
+ {
+  "nom": "Compteur énergie EC N°151 AO Izakaya",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-151-ao-izakaya",
+  "numero": "151",
+  "zone": "Activité - AO Izakaya",
+  "local": "Local technique derrière les chambres froides"
+ },
+ {
+  "nom": "Compteur énergie EG N°152 AO Izakaya",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-152-ao-izakaya",
+  "numero": "152",
+  "zone": "Activité - AO Izakaya",
+  "local": "Local technique derrière les chambres froides"
+ },
+ {
+  "nom": "Compteur Eau N°153 AO Izakaya",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-eau-n-153-ao-izakaya",
+  "numero": "153",
+  "zone": "Activité - AO Izakaya",
+  "local": "Local technique derrière les chambres froides"
+ },
+ {
+  "nom": "Compteur énergie EC N°154 Crédit Mutuel",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-154-credit-mutuel",
+  "numero": "154",
+  "zone": "Activité - Crédit Mutuel",
+  "local": "Cave, niveau -1"
+ },
+ {
+  "nom": "Compteur énergie EG N°155 Crédit Mutuel",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-155-credit-mutuel",
+  "numero": "155",
+  "zone": "Activité - Crédit Mutuel",
+  "local": "Cave, niveau -1"
+ },
+ {
+  "nom": "Compteur Eau N°156 Crédit Mutuel",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-eau-n-156-credit-mutuel",
+  "numero": "156",
+  "zone": "Activité - Crédit Mutuel",
+  "local": "Cave, niveau -1"
+ },
+ {
+  "nom": "Compteur énergie EC N°157 Ex-Délis Café",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-157-ex-delis-cafe",
+  "numero": "157",
+  "zone": "Activité - Ex-Délis Café",
+  "local": "Renfoncement derrière la caisse"
+ },
+ {
+  "nom": "Compteur énergie EG N°158 Ex-Délis Café",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-158-ex-delis-cafe",
+  "numero": "158",
+  "zone": "Activité - Ex-Délis Café",
+  "local": "Renfoncement derrière la caisse"
+ },
+ {
+  "nom": "Compteur Eau N°159 Ex-Délis Café",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-eau-n-159-ex-delis-cafe",
+  "numero": "159",
+  "zone": "Activité - Ex-Délis Café",
+  "local": "Toilettes"
+ },
+ {
+  "nom": "Compteur énergie EC N°160 Petit Olympia",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-160-petit-olympia",
+  "numero": "160",
+  "zone": "Activité - Petit Olympia",
+  "local": "Cuisine côté plonge"
+ },
+ {
+  "nom": "Compteur énergie EG N°161 Petit Olympia",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-161-petit-olympia",
+  "numero": "161",
+  "zone": "Activité - Petit Olympia",
+  "local": "Cuisine côté plonge"
+ },
+ {
+  "nom": "Compteur Eau N°162 Petit Olympia",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-eau-n-162-petit-olympia",
+  "numero": "162",
+  "zone": "Activité - Petit Olympia",
+  "local": "À côté de l'adoucisseur"
+ },
+ {
+  "nom": "Compteur énergie EC N°163 BAM",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-163-bam",
+  "numero": "163",
+  "zone": "Activité - BAM",
+  "local": "Placard derrière la caisse"
+ },
+ {
+  "nom": "Compteur énergie EG N°164 BAM",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-164-bam",
+  "numero": "164",
+  "zone": "Activité - BAM",
+  "local": "Placard derrière la caisse"
+ },
+ {
+  "nom": "Compteur Eau N°165 BAM",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-eau-n-165-bam",
+  "numero": "165",
+  "zone": "Activité - BAM",
+  "local": "Emplacement à préciser",
+  "a_confirmer": true
+ },
+ {
+  "nom": "Compteur énergie EC N°166 The New Me",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-166-the-new-me",
+  "numero": "166",
+  "zone": "Activité - The New Me",
+  "local": "Réserve derrière la caisse"
+ },
+ {
+  "nom": "Compteur énergie EG N°167 The New Me",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-167-the-new-me",
+  "numero": "167",
+  "zone": "Activité - The New Me",
+  "local": "Réserve derrière la caisse"
+ },
+ {
+  "nom": "Compteur Eau N°168 The New Me",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-eau-n-168-the-new-me",
+  "numero": "168",
+  "zone": "Activité - The New Me",
+  "local": "Toilettes"
+ },
+ {
+  "nom": "Compteur énergie EC N°169 Cuvée Noire",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-169-cuvee-noire",
+  "numero": "169",
+  "zone": "Activité - Cuvée Noire",
+  "local": "Réserve derrière la caisse"
+ },
+ {
+  "nom": "Compteur énergie EG N°170 Cuvée Noire",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-170-cuvee-noire",
+  "numero": "170",
+  "zone": "Activité - Cuvée Noire",
+  "local": "Réserve derrière la caisse"
+ },
+ {
+  "nom": "Compteur Eau N°171 Cuvée Noire",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-eau-n-171-cuvee-noire",
+  "numero": "171",
+  "zone": "Activité - Cuvée Noire",
+  "local": "Toilettes"
+ },
+ {
+  "nom": "Compteur énergie EC N°172 Eko Sport",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-172-eko-sport",
+  "numero": "172",
+  "zone": "Activité - Eko Sport",
+  "local": "Local chargeur lessiveuse"
+ },
+ {
+  "nom": "Compteur énergie EG N°173 Eko Sport",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-173-eko-sport",
+  "numero": "173",
+  "zone": "Activité - Eko Sport",
+  "local": "Local chargeur lessiveuse"
+ },
+ {
+  "nom": "Compteur Eau N°174 Eko Sport",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-eau-n-174-eko-sport",
+  "numero": "174",
+  "zone": "Activité - Eko Sport",
+  "local": "Local chargeur lessiveuse"
+ },
+ {
+  "nom": "Compteur énergie EC N°175 Baby Gap",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-175-baby-gap",
+  "numero": "175",
+  "zone": "Activité - Baby Gap",
+  "local": "Placard derrière les étagères en magasin"
+ },
+ {
+  "nom": "Compteur énergie EG N°176 Baby Gap",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-176-baby-gap",
+  "numero": "176",
+  "zone": "Activité - Baby Gap",
+  "local": "Placard derrière les étagères en magasin"
+ },
+ {
+  "nom": "Compteur Eau N°177 Baby Gap",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-eau-n-177-baby-gap",
+  "numero": "177",
+  "zone": "Activité - Baby Gap",
+  "local": "Toilettes"
+ },
+ {
+  "nom": "Compteur énergie EC N°178 Ex-Fabrique de Style",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-178-ex-fabrique-de-style",
+  "numero": "178",
+  "zone": "Activité - Ex-Fabrique de Style",
+  "local": "Placard face à l'entrée"
+ },
+ {
+  "nom": "Compteur énergie EG N°179 Ex-Fabrique de Style",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-179-ex-fabrique-de-style",
+  "numero": "179",
+  "zone": "Activité - Ex-Fabrique de Style",
+  "local": "Placard face à l'entrée"
+ },
+ {
+  "nom": "Compteur Eau N°180 Ex-Fabrique de Style",
+  "type": "eau",
+  "unite": "m³",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-eau-n-180-ex-fabrique-de-style",
+  "numero": "180",
+  "zone": "Activité - Ex-Fabrique de Style",
+  "local": "Placard derrière la caisse"
+ },
+ {
+  "nom": "Compteur énergie EC N°181 Chez Édouard",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-ec-n-181-chez-edouard",
+  "numero": "181",
+  "zone": "Activité - Chez Édouard",
+  "local": "Local derrière la réserve"
+ },
+ {
+  "nom": "Compteur énergie EG N°182 Chez Édouard",
+  "type": "energie",
+  "unite": "MWh",
+  "index": [
+   {
+    "libelle": "Index"
+   }
+  ],
+  "id": "compteur-energie-eg-n-182-chez-edouard",
+  "numero": "182",
+  "zone": "Activité - Chez Édouard",
+  "local": "Local derrière la réserve"
+ }
+]
