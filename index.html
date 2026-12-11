@@ -50,6 +50,16 @@ h1 small{display:block;font-weight:500;font-size:12px;opacity:.8;letter-spacing:
 #cloBar .clo-b{display:flex;gap:8px;flex-wrap:wrap}
 #cloBar button{height:38px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font-size:14px;font-weight:600}
 #cloBar button[hidden]{display:none}
+#dlgArchive .ar{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;text-align:left;border-radius:18px;border:1px solid rgba(255,255,255,.22);background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.03));color:#fff;padding:12px 14px;margin-top:8px}
+#dlgArchive .ar b{font-size:16px}
+#dlgArchive .ar small{display:block;font-size:12px;opacity:.7;margin-top:2px}
+#dlgArchive .ar-act{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+#dlgArchive .ar-act button{height:34px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font-size:13px;font-weight:600}
+#dlgArchive .ar-c{padding:8px 4px;border-top:1px solid rgba(255,255,255,.14);font-size:14px}
+#dlgArchive .ar-c b{display:block}
+#dlgArchive .ar-c span{opacity:.85;font-size:13px}
+#dlgArchive .ar-note{margin-top:3px;font-size:12px;color:#ffd24a}
+#dlgArchive [hidden]{display:none}
 #btnAdmin,#btnSauv{height:40px;border:0;border-radius:10px;padding:0 12px;font-size:14px;background:rgba(255,255,255,.18);color:#fff;font-weight:600}
 #btnAdmin{display:grid;grid-template-columns:auto auto;column-gap:8px;align-items:center;text-align:left;line-height:1.15;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
 #btnAdmin[hidden]{display:none}
@@ -65,27 +75,27 @@ h1 small{display:block;font-weight:500;font-size:12px;opacity:.8;letter-spacing:
 #admin.on{display:block}
 #admin .a-fond{position:absolute;inset:0;background:rgba(5,10,25,.45)}
 #admin .a-pan{position:absolute;top:64px;right:14px;width:min(430px,calc(100vw - 28px));max-height:calc(100vh - 80px);overflow:auto;border-radius:24px;padding:18px;color:#fff;background:radial-gradient(circle at 80% -10%,#1d4a8a,#0a1226 70%);border:1px solid rgba(255,255,255,.2);box-shadow:0 18px 50px rgba(0,0,0,.5)}
-#admin .a-haut,#dlgSauv .a-haut{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:6px}
-#admin .a-haut b,#dlgSauv .a-haut b{display:block;font-size:18px}#admin .a-haut small,#dlgSauv .a-haut small{font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.65}
-#admin .a-bt,#dlgSauv .a-bt{display:flex;gap:8px}
-#admin .a-bt button,#dlgSauv .a-bt button{white-space:nowrap;height:38px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font-size:14px;font-weight:600}
-#admin .a-bt button.ico,#dlgSauv .a-bt button.ico{width:38px;padding:0}
-#admin .a-sec,#dlgSauv .a-sec{margin:14px 2px 8px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
+#admin .a-haut,#dlgSauv .a-haut,#dlgArchive .a-haut{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:6px}
+#admin .a-haut b,#dlgSauv .a-haut b,#dlgArchive .a-haut b{display:block;font-size:18px}#admin .a-haut small,#dlgSauv .a-haut small,#dlgArchive .a-haut small{font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.65}
+#admin .a-bt,#dlgSauv .a-bt,#dlgArchive .a-bt{display:flex;gap:8px}
+#admin .a-bt button,#dlgSauv .a-bt button,#dlgArchive .a-bt button{white-space:nowrap;height:38px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font-size:14px;font-weight:600}
+#admin .a-bt button.ico,#dlgSauv .a-bt button.ico,#dlgArchive .a-bt button.ico{width:38px;padding:0}
+#admin .a-sec,#dlgSauv .a-sec,#dlgArchive .a-sec{margin:14px 2px 8px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
 #admin .a-l{display:block;font-size:12px;opacity:.9;margin-bottom:8px}
 #admin .a-l select,#admin .a-l input{display:block;width:100%;height:44px;margin-top:4px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);color:#fff;padding:0 16px;font-size:16px}
 #admin option{color:#000}
 #admin .a-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-#admin .a-info,#dlgSauv .a-info{font-size:13px;opacity:.8;margin:2px 4px 4px}
+#admin .a-info,#dlgSauv .a-info,#dlgArchive .a-info{font-size:13px;opacity:.8;margin:2px 4px 4px}
 #admin .a-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-#admin .a-btns button,#dlgSauv .s-btns button{border-radius:20px;border:1px solid rgba(255,255,255,.22);background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.03));color:#fff;padding:14px;text-align:left}
-#admin .a-btns button b,#dlgSauv .s-btns button b{display:block;font-size:17px}#admin .a-btns button small,#dlgSauv .s-btns button small{display:block;font-size:12px;opacity:.7;margin-top:3px}
+#admin .a-btns button,#dlgSauv .s-btns button,#dlgArchive .s-btns button{border-radius:20px;border:1px solid rgba(255,255,255,.22);background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.03));color:#fff;padding:14px;text-align:left}
+#admin .a-btns button b,#dlgSauv .s-btns button b,#dlgArchive .s-btns button b{display:block;font-size:17px}#admin .a-btns button small,#dlgSauv .s-btns button small,#dlgArchive .s-btns button small{display:block;font-size:12px;opacity:.7;margin-top:3px}
 #admin .a-btns button.large{grid-column:1/3;background:linear-gradient(135deg,#ffb23f,#f08a00);color:#1b1200;border-color:transparent}
 #admin .a-btns button.large small{opacity:.8}
 #admin .a-pied{margin:12px 4px 0;font-size:12px;opacity:.6}
-#dlgSauv{border:1px solid rgba(255,255,255,.2);border-radius:24px;padding:18px;width:min(430px,calc(100vw - 28px));max-width:none;max-height:calc(100vh - 80px);overflow:auto;color:#fff;background:radial-gradient(circle at 80% -10%,#1d4a8a,#0a1226 70%);box-shadow:0 18px 50px rgba(0,0,0,.5)}
-#dlgSauv::backdrop{background:rgba(5,10,25,.45)}
+#dlgSauv,#dlgArchive{border:1px solid rgba(255,255,255,.2);border-radius:24px;padding:18px;width:min(430px,calc(100vw - 28px));max-width:none;max-height:calc(100vh - 80px);overflow:auto;color:#fff;background:radial-gradient(circle at 80% -10%,#1d4a8a,#0a1226 70%);box-shadow:0 18px 50px rgba(0,0,0,.5)}
+#dlgSauv::backdrop,#dlgArchive::backdrop{background:rgba(5,10,25,.45)}
 #dlgSauv .s-etat{font-size:13px;opacity:.85;margin:4px 2px}
-#dlgSauv .s-btns{display:grid;gap:10px}
+#dlgSauv .s-btns,#dlgArchive .s-btns{display:grid;gap:10px}
 #dlgSauv .cp{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid rgba(255,255,255,.14);padding:8px 2px;font-size:14px}
 #dlgSauv .cp button{height:34px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;padding:0 14px;font-size:13px;font-weight:600}
 .conso{display:none}
@@ -222,6 +232,7 @@ td:first-child{font-weight:700}
     <div id="resume"></div>
     <button id="cloturer" type="button" class="primaire">🔒 Clôturer la ronde</button>
     <p class="aide" style="margin-bottom:14px">Fige les relevés et enregistre l'Excel et le PDF sur la tablette. Seul un administrateur peut rouvrir une ronde clôturée.</p>
+    <button id="btnArchive" type="button" style="margin-bottom:14px">📁 Rondes terminées<span id="nArch"></span></button>
     <div class="deux" style="margin:0 0 12px"><button id="rapportPdf" type="button">📄 Rapport d'anomalies (PDF)</button><button id="consoPdf" type="button">📈 Rapport de consommations (PDF)</button></div>
     <label class="champ">Destinataires du mail (séparés par une virgule)
       <input id="dest" type="text" inputmode="email" placeholder="prenom.nom@exemple.fr, autre@exemple.fr">
@@ -266,6 +277,12 @@ td:first-child{font-weight:700}
     <div class="a-pied" id="admEtat">Chargement…</div>
   </div>
 </div>
+<dialog id="dlgArchive">
+  <div class="a-haut" tabindex="-1" autofocus style="outline:none"><div><b id="arTitre">Rondes terminées</b><small id="arSous">Archive de la tablette</small></div><div class="a-bt"><button id="arRetour" type="button" class="ico" aria-label="Retour" hidden>←</button><button id="arFermer" type="button" class="ico" aria-label="Fermer">✕</button></div></div>
+  <div id="arListe"></div>
+  <div id="arLecture" hidden></div>
+  <input type="file" id="arFichier" accept=".json,application/json" hidden>
+</dialog>
 <dialog id="dlgSauv">
   <div class="a-haut" tabindex="-1" autofocus style="outline:none"><div><b>Sauvegarde</b><small>Copies de sécurité</small></div><div class="a-bt"><button id="sauvFermer" type="button" class="ico" aria-label="Fermer">✕</button></div></div>
   <div class="s-etat" id="sauvEtat"></div>
@@ -669,35 +686,96 @@ function majCloture(){
   document.getElementById('cloRouvrir').hidden = role !== 'admin';
   if (c) document.getElementById('cloInfo').textContent = 'Le ' + new Date(c.t).toLocaleString('fr-FR', {dateStyle: 'short', timeStyle: 'short'}) + (c.interv ? ' par ' + c.interv : '') + '. Plus de modification possible.';
 }
-const xlsxRonde = () => new File([construireXlsx()], 'releve-ed7_' + brouillon.date + '.xlsx', {type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
-function pdfRonde(){
-  const S = {[brouillon.date]: {interv: document.getElementById('interv').value, v: brouillon.v}};
-  return new File([pdfReleves(S, [brouillon.date], 'Ronde du ' + dFr(brouillon.date) + ' - éditée le ' + new Date().toLocaleDateString('fr-FR'))], 'releve-ed7_' + brouillon.date + '.pdf', {type: 'application/pdf'});
+const XLSX_TYPE = 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet';
+const rondeCourante = () => ({id: brouillon.cloture.id, date: brouillon.date, interv: brouillon.cloture.interv || '', t: brouillon.cloture.t, v: brouillon.v, notes: brouillon.notes || {}});
+const xlsxDe = r => new File([construireXlsx([{date: r.date, interv: r.interv, v: r.v}])], 'releve-ed7_' + r.date + '.xlsx', {type: XLSX_TYPE});
+const pdfDe = r => new File([pdfReleves({[r.date]: {interv: r.interv, v: r.v}}, [r.date], 'Ronde du ' + dFr(r.date) + ' - éditée le ' + new Date().toLocaleDateString('fr-FR'))], 'releve-ed7_' + r.date + '.pdf', {type: 'application/pdf'});
+async function jsonDe(r){
+  const photos = {};
+  for (const n of Object.values(r.notes || {})) for (const id of n.photos || []){ const d = await photoGet(id).catch(() => null); if (d) photos[id] = d; }
+  return new File([JSON.stringify({format: 'ronde-ed7', version: 1, id: r.id, date: r.date, interv: r.interv, t: r.t, v: r.v, notes: r.notes || {}, photos})], 'ronde-ed7_' + r.date + '.json', {type: 'application/json'});
 }
-const fichiersRonde = () => [xlsxRonde(), pdfRonde()];
-function enregistrerRonde(){ fichiersRonde().forEach((f, k) => setTimeout(() => telecharger(f), k * 500)); }
-async function partagerRonde(){
-  const f = fichiersRonde();
+async function enregistrerDe(r){ const f = [xlsxDe(r), pdfDe(r), await jsonDe(r)]; f.forEach((x, k) => setTimeout(() => telecharger(x), k * 500)); }
+async function partagerDe(r){
+  const f = [xlsxDe(r), pdfDe(r)];
   if (navigator.canShare && navigator.canShare({files: f})){
-    try { await navigator.share({files: f, title: 'Ronde compteurs EDVII', text: 'Ronde du ' + dFr(brouillon.date)}); return; } catch(e){ if (e.name === 'AbortError') return; }
+    try { await navigator.share({files: f, title: 'Ronde compteurs EDVII', text: 'Ronde du ' + dFr(r.date)}); return; } catch(e){ if (e.name === 'AbortError') return; }
   }
-  enregistrerRonde();
+  f.forEach((x, k) => setTimeout(() => telecharger(x), k * 500));
 }
+// Archive des rondes terminées (dans la tablette)
+const KEY_ARCH = 'releve-ed7-archive';
+const lireArch = () => { try { return JSON.parse(localStorage.getItem(KEY_ARCH)) || []; } catch(e){ return []; } };
+function ecrireArch(l){
+  l.sort((a, b) => b.date.localeCompare(a.date) || b.t - a.t);
+  try { localStorage.setItem(KEY_ARCH, JSON.stringify(l)); majBtnArch(); return true; }
+  catch(e){ alert('Archive pleine : supprime d\'anciennes rondes après les avoir enregistrées.'); return false; }
+}
+function majBtnArch(){ const n = lireArch().length; document.getElementById('nArch').textContent = n ? ' (' + n + ')' : ''; }
+function archiver(r){ ecrireArch(lireArch().filter(x => x.id !== r.id).concat([{id: r.id, date: r.date, interv: r.interv, t: r.t, n: nbSaisies({v: r.v}), v: r.v, notes: r.notes}])); }
 function cloturer(){
   if (brouillon.cloture) return;
   if (!confirm('Clôturer la ronde ? Les relevés seront figés et l\'Excel et le PDF seront enregistrés sur la tablette.')) return;
   if (!preparer()) return;
-  brouillon.cloture = {t: Date.now(), interv: document.getElementById('interv').value};
-  sauver(); majCloture(); enregistrerRonde();
+  const t = Date.now();
+  brouillon.cloture = {t, id: brouillon.date + '_' + t, interv: document.getElementById('interv').value};
+  sauver(); majCloture();
+  const r = rondeCourante(); archiver(r); enregistrerDe(r);
 }
 document.getElementById('cloturer').onclick = cloturer;
-document.getElementById('cloPartager').onclick = partagerRonde;
-document.getElementById('cloTelech').onclick = enregistrerRonde;
+document.getElementById('cloPartager').onclick = () => partagerDe(rondeCourante());
+document.getElementById('cloTelech').onclick = () => enregistrerDe(rondeCourante());
 document.getElementById('cloRouvrir').onclick = () => {
   if (role !== 'admin') return;
   if (!confirm('Rouvrir la ronde ? Les relevés redeviendront modifiables.')) return;
+  if (brouillon.cloture.id) ecrireArch(lireArch().filter(x => x.id !== brouillon.cloture.id));
   delete brouillon.cloture; sauver(); majCloture();
 };
+
+const dlgA = document.getElementById('dlgArchive'), $r = i => document.getElementById(i);
+let arCourante = null;
+function arListe(){
+  arCourante = null;
+  $r('arTitre').textContent = 'Rondes terminées'; $r('arSous').textContent = 'Archive de la tablette';
+  $r('arRetour').hidden = true; $r('arLecture').hidden = true; $r('arListe').hidden = false;
+  const l = lireArch();
+  $r('arListe').innerHTML = '<div class="s-btns"><button id="arImport" type="button"><b>Ouvrir un fichier de ronde</b><small>Relire une ronde enregistrée plus tôt (fichier .json)</small></button></div><div class="a-sec">' + (l.length ? 'Rondes de la tablette' : 'Aucune ronde terminée') + '</div>' +
+    l.map(r => '<button type="button" class="ar" data-id="' + esc(r.id) + '"><span><b>' + dFr(r.date) + '</b><small>' + esc(r.interv || 'Intervenant non indiqué') + ' · ' + r.n + ' valeur(s)</small></span><span>›</span></button>').join('');
+  $r('arImport').onclick = () => $r('arFichier').click();
+  $r('arListe').querySelectorAll('.ar').forEach(b => b.onclick = () => { const r = lireArch().find(x => x.id === b.dataset.id); if (r) arLire(r); });
+}
+function arLire(r){
+  arCourante = r;
+  $r('arTitre').textContent = 'Ronde du ' + dFr(r.date); $r('arSous').textContent = (r.interv || 'Intervenant non indiqué') + ' · ' + r.n + ' valeur(s)';
+  $r('arRetour').hidden = false; $r('arListe').hidden = true; $r('arLecture').hidden = false;
+  let zone = '', h = '<div class="ar-act"><button type="button" data-a="xlsx">Excel</button><button type="button" data-a="pdf">PDF</button><button type="button" data-a="json">Fichier .json</button><button type="button" data-a="part">Partager</button>' + (role === 'admin' ? '<button type="button" data-a="sup">Supprimer</button>' : '') + '</div>';
+  compteurs.filter(c => c.index.some(i => r.v[cle(c, i)])).sort((a, b) => batiment(a).localeCompare(batiment(b), 'fr')).forEach(c => {
+    if (batiment(c) !== zone){ zone = batiment(c); h += '<div class="a-sec">' + esc(zone) + '</div>'; }
+    const v = c.index.map(i => { const e = r.v[cle(c, i)]; return e ? esc(i.libelle) + ' = ' + (e.hs ? 'HS' : esc(e.v) + ' ' + esc(c.unite)) : null; }).filter(Boolean).join(' · ');
+    const n = (r.notes || {})[c.id];
+    h += '<div class="ar-c"><b>' + esc(nomCompteur(c)) + '</b><span>' + v + '</span>' + (aNote(n) ? '<div class="ar-note">⚑ ' + esc(n.texte || n.type || 'Note jointe') + '</div>' : '') + '</div>';
+  });
+  $r('arLecture').innerHTML = h;
+  $r('arLecture').querySelectorAll('[data-a]').forEach(b => b.onclick = async () => {
+    const a = b.dataset.a;
+    if (a === 'xlsx') telecharger(xlsxDe(r));
+    else if (a === 'pdf') telecharger(pdfDe(r));
+    else if (a === 'json') telecharger(await jsonDe(r));
+    else if (a === 'part') partagerDe(r);
+    else if (a === 'sup' && confirm('Supprimer cette ronde de la tablette ? Vérifie que tes fichiers sont bien enregistrés.')){ ecrireArch(lireArch().filter(x => x.id !== r.id)); arListe(); }
+  });
+}
+async function arImporter(fic){
+  let b; try { b = JSON.parse(await fic.text()); } catch(e){ b = null; }
+  if (!b || !b.v || !b.date){ alert('Ce fichier n\'est pas une ronde enregistrée par l\'application.'); return; }
+  const ph = b.photos || {}; for (const k in ph) await photoPut(k, ph[k]);
+  const r = {id: b.id || (b.date + '_' + (b.t || Date.now())), date: b.date, interv: b.interv || b.intervenant || '', t: b.t || Date.now(), n: nbSaisies({v: b.v}), v: b.v, notes: b.notes || {}};
+  if (ecrireArch(lireArch().filter(x => x.id !== r.id).concat([r]))) arLire(r);
+}
+$r('btnArchive').onclick = () => { arListe(); dlgA.showModal(); };
+$r('arFermer').onclick = () => dlgA.close();
+$r('arRetour').onclick = arListe;
+$r('arFichier').onchange = e => { const f = e.target.files[0]; e.target.value = ''; if (f) arImporter(f); };
 
 function surChangement(r, mutation){
   const c = compteurs[r.dataset.c], i = c.index[r.dataset.i];
@@ -1270,7 +1348,7 @@ window.addEventListener('pagehide', () => copie(true));
 const noterConnexion = () => localStorage.setItem(KEY_CO, String(Date.now()));
 if (navigator.onLine) noterConnexion();
 window.addEventListener('online', noterConnexion);
-majSauvegarde();
+majSauvegarde(); majBtnArch();
 
 // Historique chiffré : la clé est retenue sur l'appareil après la première saisie d'un mot de passe administrateur
 const KEY_HK = 'releve-ed7-hk';
