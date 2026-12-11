@@ -43,6 +43,13 @@ h1 small{display:block;font-weight:500;font-size:12px;opacity:.8;letter-spacing:
 .date{display:flex;align-items:center;gap:8px;font-size:15px}
 .date input{height:40px;font-size:16px;border:0;border-radius:10px;padding:0 10px}
 .droite{justify-self:end;display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+#cloBar{margin:10px 12px;padding:12px 14px;border-radius:16px;color:#fff;background:radial-gradient(circle at 80% -10%,#1d4a8a,#0a1226 70%);border:1px solid rgba(255,255,255,.2);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+#cloBar[hidden]{display:none}
+#cloBar b{display:block;font-size:15px}
+#cloBar small{display:block;font-size:12px;opacity:.75;margin-top:2px}
+#cloBar .clo-b{display:flex;gap:8px;flex-wrap:wrap}
+#cloBar button{height:38px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font-size:14px;font-weight:600}
+#cloBar button[hidden]{display:none}
 #btnAdmin,#btnSauv{height:40px;border:0;border-radius:10px;padding:0 12px;font-size:14px;background:rgba(255,255,255,.18);color:#fff;font-weight:600}
 #btnAdmin{display:grid;grid-template-columns:auto auto;column-gap:8px;align-items:center;text-align:left;line-height:1.15;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
 #btnAdmin[hidden]{display:none}
@@ -202,6 +209,10 @@ td:first-child{font-weight:700}
 <main>
   <p class="count" id="count"></p>
   <div id="histVerr" hidden style="margin:10px 12px;padding:10px 14px;border-radius:12px;background:#fff4cf;color:#6b4a00;font-size:14px">Historique verrouillé sur cet appareil : un administrateur doit se connecter une fois avec son mot de passe.</div>
+  <div id="cloBar" hidden>
+    <div><b>🔒 Ronde clôturée</b><small id="cloInfo"></small></div>
+    <div class="clo-b"><button id="cloPartager" type="button">Partager</button><button id="cloTelech" type="button">Télécharger</button><button id="cloRouvrir" type="button" hidden>Rouvrir</button></div>
+  </div>
   <div id="list"></div>
   <section class="envoi">
     <h2>Terminer le relevé</h2>
@@ -209,6 +220,8 @@ td:first-child{font-weight:700}
       <select id="interv"><option value="">Choisir...</option></select>
     </label>
     <div id="resume"></div>
+    <button id="cloturer" type="button" class="primaire">🔒 Clôturer la ronde</button>
+    <p class="aide" style="margin-bottom:14px">Fige les relevés et enregistre l'Excel et le PDF sur la tablette. Seul un administrateur peut rouvrir une ronde clôturée.</p>
     <div class="deux" style="margin:0 0 12px"><button id="rapportPdf" type="button">📄 Rapport d'anomalies (PDF)</button><button id="consoPdf" type="button">📈 Rapport de consommations (PDF)</button></div>
     <label class="champ">Destinataires du mail (séparés par une virgule)
       <input id="dest" type="text" inputmode="email" placeholder="prenom.nom@exemple.fr, autre@exemple.fr">
@@ -642,8 +655,49 @@ function afficher(){
     majCarte(card, c); majBulle(card, c);
     zone.appendChild(card);
   }
-  progression();
+  progression(); majCloture();
 }
+
+// Clôture de la ronde : les relevés sont figés, l'Excel et le PDF sont enregistrés sur la tablette
+function majCloture(){
+  const c = brouillon.cloture;
+  document.getElementById('cloBar').hidden = !c;
+  document.getElementById('list').inert = !!c;
+  document.getElementById('interv').disabled = !!c; document.getElementById('date').disabled = !!c;
+  document.getElementById('cloturer').hidden = !!c;
+  document.getElementById('effacer').textContent = c ? 'Démarrer une nouvelle ronde' : 'Effacer toute ma saisie';
+  document.getElementById('cloRouvrir').hidden = role !== 'admin';
+  if (c) document.getElementById('cloInfo').textContent = 'Le ' + new Date(c.t).toLocaleString('fr-FR', {dateStyle: 'short', timeStyle: 'short'}) + (c.interv ? ' par ' + c.interv : '') + '. Plus de modification possible.';
+}
+const xlsxRonde = () => new File([construireXlsx()], 'releve-ed7_' + brouillon.date + '.xlsx', {type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+function pdfRonde(){
+  const S = {[brouillon.date]: {interv: document.getElementById('interv').value, v: brouillon.v}};
+  return new File([pdfReleves(S, [brouillon.date], 'Ronde du ' + dFr(brouillon.date) + ' - éditée le ' + new Date().toLocaleDateString('fr-FR'))], 'releve-ed7_' + brouillon.date + '.pdf', {type: 'application/pdf'});
+}
+const fichiersRonde = () => [xlsxRonde(), pdfRonde()];
+function enregistrerRonde(){ fichiersRonde().forEach((f, k) => setTimeout(() => telecharger(f), k * 500)); }
+async function partagerRonde(){
+  const f = fichiersRonde();
+  if (navigator.canShare && navigator.canShare({files: f})){
+    try { await navigator.share({files: f, title: 'Ronde compteurs EDVII', text: 'Ronde du ' + dFr(brouillon.date)}); return; } catch(e){ if (e.name === 'AbortError') return; }
+  }
+  enregistrerRonde();
+}
+function cloturer(){
+  if (brouillon.cloture) return;
+  if (!confirm('Clôturer la ronde ? Les relevés seront figés et l\'Excel et le PDF seront enregistrés sur la tablette.')) return;
+  if (!preparer()) return;
+  brouillon.cloture = {t: Date.now(), interv: document.getElementById('interv').value};
+  sauver(); majCloture(); enregistrerRonde();
+}
+document.getElementById('cloturer').onclick = cloturer;
+document.getElementById('cloPartager').onclick = partagerRonde;
+document.getElementById('cloTelech').onclick = enregistrerRonde;
+document.getElementById('cloRouvrir').onclick = () => {
+  if (role !== 'admin') return;
+  if (!confirm('Rouvrir la ronde ? Les relevés redeviendront modifiables.')) return;
+  delete brouillon.cloture; sauver(); majCloture();
+};
 
 function surChangement(r, mutation){
   const c = compteurs[r.dataset.c], i = c.index[r.dataset.i];
@@ -731,8 +785,9 @@ function initDate(){
 }
 
 document.getElementById('effacer').onclick = () => {
-  if (!confirm('Effacer toute la saisie de ce relevé ?')) return;
-  copie(true); brouillon = { date: brouillon.date, v: {} }; sauver(); afficher();
+  const ferme = !!brouillon.cloture;
+  if (!confirm(ferme ? 'Démarrer une nouvelle ronde ? Vérifie que l\'Excel et le PDF sont bien enregistrés ou envoyés. Une copie de sécurité est gardée.' : 'Effacer toute la saisie de ce relevé ?')) return;
+  copie(true); brouillon = { date: brouillon.date, v: {} }; sauver(); if (ferme) initDate(); afficher();
 };
 
 
@@ -969,6 +1024,7 @@ function appliquerRole(r){
   role = r; document.getElementById('accueil').style.display = r ? 'none' : 'block';
   document.getElementById('btnAdmin').hidden = r !== 'admin';
   try { document.getElementById('adminNom').textContent = r === 'admin' ? (sessionStorage.getItem('releve-ed7-nom') || '') : ''; } catch(e){}
+  majCloture();
   if (r === 'admin' && compteurs.length) chargerHistorique().then(() => { initDate(); afficher(); });
 }
 window.addEventListener('message', e => { if (e.data && e.data.accueil) appliquerRole(e.data.accueil); });
@@ -1051,9 +1107,8 @@ function pdfGenerique(titre, sous, corps){
 }
 const periodeTxt = (du, au) => 'Période : du ' + dFr(du || $a('admDu').value) + ' au ' + dFr(au || $a('admAu').value) + ' - édité le ' + new Date().toLocaleDateString('fr-FR');
 
-function admPdfReleves(){
-  const S = admSerie(), d = admDates(); if (!d.length){ alert('Aucun relevé dans cette période.'); return; }
-  const blob = pdfGenerique('Relevés des compteurs', periodeTxt(), cx => {
+function pdfReleves(S, d, sous){
+  return pdfGenerique('Relevés des compteurs', sous, cx => {
     d.forEach(date => {
       cx.besoin(40); cx.p('Relevé du ' + dFr(date) + (S[date].interv ? ' - ' + S[date].interv : ''), 13, true, [0.06, 0.30, 0.51]); cx.espace(2);
       let zone = '';
@@ -1065,7 +1120,10 @@ function admPdfReleves(){
       cx.espace(8); cx.trait();
     });
   });
-  admDeposer(new File([blob], 'releves-ed7_' + $a('admDu').value + '_' + $a('admAu').value + '.pdf', {type: 'application/pdf'}));
+}
+function admPdfReleves(){
+  const S = admSerie(), d = admDates(); if (!d.length){ alert('Aucun relevé dans cette période.'); return; }
+  admDeposer(new File([pdfReleves(S, d, periodeTxt())], 'releves-ed7_' + $a('admDu').value + '_' + $a('admAu').value + '.pdf', {type: 'application/pdf'}));
 }
 
 // Consommations : différence entre relevés consécutifs, dernière période comparée à la précédente. Constats chiffrés, sans interprétation.
