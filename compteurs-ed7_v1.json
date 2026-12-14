@@ -557,8 +557,7 @@
   "id": "compteur-electrique-n28-desenfumage-zara",
   "numero": "28",
   "zone": "Activité - BYD",
-  "local": "Chez BYD (emplacement exact à préciser)",
-  "a_confirmer": true,
+  "local": "TGBT SS-2, face TGS",
   "plus_tard": true
  },
  {
@@ -574,8 +573,7 @@
   "id": "compteur-electrique-n29-ascenseurs-b6",
   "numero": "29",
   "zone": "Poste livraison SG",
-  "local": "Poste de livraison Services Généraux, TGBT (LTE-SG 01), niveau -2",
-  "a_confirmer": true
+  "local": "Poste de livraison Services Généraux, TGBT (LTE-SG 01), niveau -2"
  },
  {
   "nom": "Compteur électrique N°30 EDF Bât. F",
@@ -1322,8 +1320,7 @@
   "id": "compteur-energie-eg-n185-energie-froid-bureaux-olympia",
   "numero": "185",
   "zone": "Bât. F - Olympia",
-  "local": "Olympia (BAT F), compteur Bureau, niveau à préciser",
-  "a_confirmer": true
+  "local": "Local technique Olympia, LT CTA SS-5 (accompagnement nécessaire)"
  },
  {
   "nom": "Compteur Eau N°186 Energie Froid Bureaux Olympia",
@@ -1338,8 +1335,7 @@
   "id": "compteur-eau-n186-energie-froid-bureaux-olympia",
   "numero": "186",
   "zone": "Bât. F - Olympia",
-  "local": "Olympia (BAT F), compteur Bureau, niveau à préciser",
-  "a_confirmer": true
+  "local": "Local technique Olympia, LT CTA SS-5 (accompagnement nécessaire)"
  },
  {
   "nom": "Compteur énergie EG N°187 Energie Froid Salle Olympia",
@@ -1354,8 +1350,7 @@
   "id": "compteur-energie-eg-n187-energie-froid-salle-olympia",
   "numero": "187",
   "zone": "Bât. F - Olympia",
-  "local": "Olympia (BAT F), compteur Salle, niveau à préciser",
-  "a_confirmer": true
+  "local": "Local technique Olympia, LT CTA SS-5 (accompagnement nécessaire)"
  },
  {
   "nom": "Compteur Eau N°188 Energie Froid Salle Olympia",
@@ -1370,8 +1365,7 @@
   "id": "compteur-eau-n188-energie-froid-salle-olympia",
   "numero": "188",
   "zone": "Bât. F - Olympia",
-  "local": "Olympia (BAT F), compteur Salle, niveau à préciser",
-  "a_confirmer": true
+  "local": "Local technique Olympia, LT CTA SS-5 (accompagnement nécessaire)"
  },
  {
   "nom": "Clim EP KROLL",
@@ -2124,8 +2118,7 @@
   "id": "compteur-eau-n-165-bam",
   "numero": "165",
   "zone": "Activité - BAM",
-  "local": "Emplacement à préciser",
-  "a_confirmer": true
+  "local": "Chez BAM, RDC, placard de droite"
  },
  {
   "nom": "Compteur énergie EC N°166 The New Me",

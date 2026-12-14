@@ -812,11 +812,10 @@ function dessinerFiltres(){
   for (const c of compteurs) if (aTraiter(c)){ reste.tous = (reste.tous || 0) + 1; const g = groupe(c); reste[g] = (reste[g] || 0) + 1; if (estInfra(c)) reste.infra = (reste.infra || 0) + 1; }
   const badge = k => compteurs.length ? ' <span class="n">' + (reste[k] || '✓') + '</span>' : '';
   document.getElementById('chips').innerHTML =
-    groupes.map(g => '<button class="chip' + (g === filtreGroupe ? ' on' : '') + '" data-g="g" data-k="' + g + '">' + nomGroupe(g) + badge(g) + '</button>').join('')
+    groupes.map(g => '<button class="chip' + (g === filtreGroupe && !filtreStatut ? ' on' : '') + '" data-g="g" data-k="' + g + '">' + nomGroupe(g) + badge(g) + '</button>').join('')
     + '<span class="sep"></span>'
     + '<button class="chip' + (filtreStatut === 'verifier' ? ' on' : '') + '" data-g="s" data-k="verifier">À vérifier</button>'
-    + '<button class="chip' + (filtreStatut === 'anomalie' ? ' on' : '') + '" data-g="s" data-k="anomalie">Anomalies' + (nbNotes() ? ' <span class="n">' + nbNotes() + '</span>' : '') + '</button>'
-    + '<button class="chip' + (filtreStatut === 'confirmer' ? ' on' : '') + '" data-g="s" data-k="confirmer">À confirmer' + (compteurs.some(c => c.a_confirmer) ? ' <span class="n">' + compteurs.filter(c => c.a_confirmer).length + '</span>' : '') + '</button>';
+    + '<button class="chip' + (filtreStatut === 'anomalie' ? ' on' : '') + '" data-g="s" data-k="anomalie">Anomalies' + (nbNotes() ? ' <span class="n">' + nbNotes() + '</span>' : '') + '</button>';
   // Menus qui apparaissent après le choix d'un onglet : sous-bâtiment (BAT C1, C2…) puis type
   let menus = '';
   if (filtreGroupe !== 'climep' && compteurs.length){
@@ -838,8 +837,9 @@ function dessinerFiltres(){
 dessinerFiltres();
 document.getElementById('chips').onclick = e => {
   const b = e.target.closest('.chip'); if (!b) return;
-  if (b.dataset.g === 's') filtreStatut = filtreStatut === b.dataset.k ? null : b.dataset.k; // second appui : on retire le filtre
-  else { filtreGroupe = b.dataset.k; filtreSous = 'tous'; filtreType = 'tous'; }
+  // Un seul onglet actif à la fois : choisir un onglet retire le filtre de statut, et inversement
+  if (b.dataset.g === 's'){ filtreStatut = filtreStatut === b.dataset.k ? null : b.dataset.k; filtreGroupe = 'tous'; filtreSous = 'tous'; filtreType = 'tous'; } // second appui : on retire le filtre
+  else { filtreStatut = null; filtreGroupe = b.dataset.k; filtreSous = 'tous'; filtreType = 'tous'; }
   dessinerFiltres(); afficher();
 };
 document.getElementById('menus').onchange = e => {
