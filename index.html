@@ -243,6 +243,7 @@ td:first-child{font-weight:700}
     <button id="cloturer" type="button" class="primaire">🔒 Clôturer la ronde</button>
     <p class="aide" style="margin-bottom:14px">Fige les relevés et enregistre l'Excel et le PDF sur la tablette. Seul un administrateur peut rouvrir une ronde clôturée.</p>
     <button id="btnArchive" type="button" style="margin-bottom:14px">📁 Rondes terminées<span id="nArch"></span></button>
+    <button id="btnDossier" type="button" style="margin-bottom:14px" hidden>📂 Choisir le dossier</button>
     <button id="exporter" class="primaire">Partager</button>
     <p class="aide">Ouvre le dossier du mois de la ronde dans « Rondes terminées » : on choisit l'Excel, le PDF ou le .json, puis Partager ou Télécharger.</p>
   </section>
@@ -601,11 +602,58 @@ function preparer(){
   copie(true);
   return new File([construireXlsx()], nom, {type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
 }
-function telecharger(fichier){
+// Dossier cible (PC avec Chrome ou Edge) : Excel, PDF et JSON sont enregistrés ensemble dans le dossier choisi.
+// Sur tablette ce choix n'existe pas : les fichiers se téléchargent comme avant.
+let dirCible = null, dirEtat = 'aucun';
+const dirDB = () => new Promise((res, rej) => { const q = indexedDB.open('releve-ed7-dossier', 1); q.onupgradeneeded = () => q.result.createObjectStore('kv'); q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error); });
+async function dirLire(){ const d = await dirDB(); return new Promise((res, rej) => { const q = d.transaction('kv').objectStore('kv').get('dir'); q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error); }); }
+async function dirSauver(h){ const d = await dirDB(); return new Promise((res, rej) => { const q = d.transaction('kv', 'readwrite').objectStore('kv').put(h, 'dir'); q.onsuccess = () => res(); q.onerror = () => rej(q.error); }); }
+const dossierActif = () => dirEtat === 'ok' && !!dirCible;
+function majBtnDossier(){
+  const b = document.getElementById('btnDossier'); if (!b) return;
+  if (!window.showDirectoryPicker){ b.hidden = true; return; }
+  b.hidden = false;
+  b.textContent = dirEtat === 'ok' ? '📂 Dossier : ' + (dirCible.name || 'choisi') : dirEtat === 'reconnect' ? '📂 Reconnecter le dossier' : '📂 Choisir le dossier';
+}
+async function initDossier(){
+  if (window.showDirectoryPicker){
+    try {
+      const h = await dirLire();
+      if (h){ let p = 'prompt'; try { p = await h.queryPermission({mode: 'readwrite'}); } catch(e){} dirCible = h; dirEtat = p === 'granted' ? 'ok' : 'reconnect'; }
+    } catch(e){}
+  }
+  majBtnDossier();
+}
+document.getElementById('btnDossier').onclick = async () => {
+  try {
+    if (dirEtat === 'reconnect'){
+      const p = await dirCible.requestPermission({mode: 'readwrite'});
+      if (p !== 'granted'){ alert('Accès au dossier refusé.'); return; }
+      dirEtat = 'ok';
+    } else {
+      dirCible = await window.showDirectoryPicker({mode: 'readwrite', id: 'releve-ed7'});
+      await dirSauver(dirCible); dirEtat = 'ok';
+    }
+    majBtnDossier();
+  } catch(e){ if (e.name !== 'AbortError') alert('Dossier : ' + e.message); }
+};
+async function ecrireDossier(f){
+  const fh = await dirCible.getFileHandle(f.name, {create: true});
+  const w = await fh.createWritable(); await w.write(f); await w.close();
+}
+function telechargerNavigateur(fichier){
   const a = document.createElement('a');
   a.href = URL.createObjectURL(fichier); a.download = fichier.name; document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 3000);
 }
+function telecharger(fichier){
+  if (dossierActif()){
+    ecrireDossier(fichier).catch(() => { dirEtat = 'reconnect'; majBtnDossier(); telechargerNavigateur(fichier); });
+    return;
+  }
+  telechargerNavigateur(fichier);
+}
+initDossier();
 document.getElementById('exporter').onclick = () => { arMois(brouillon.date.slice(0, 7)); dlgA.showModal(); };
 function listeIntervenants(noms, choisi){
   const sel = document.getElementById('interv');
@@ -684,7 +732,7 @@ async function jsonDe(r){
 async function enregistrerDe(r){ const f = [xlsxDe(r), pdfDe(r), await jsonDe(r)]; f.forEach((x, k) => setTimeout(() => telecharger(x), k * 500)); }
 async function partagerDe(r){
   const f = [xlsxDe(r), pdfDe(r)];
-  if (navigator.canShare && navigator.canShare({files: f})){
+  if (!dossierActif() && navigator.canShare && navigator.canShare({files: f})){
     try { await navigator.share({files: f, title: 'Ronde compteurs EDVII', text: 'Ronde du ' + dFr(r.date)}); return; } catch(e){ if (e.name === 'AbortError') return; }
   }
   f.forEach((x, k) => setTimeout(() => telecharger(x), k * 500));
@@ -755,7 +803,7 @@ function arMois(m){
   $r('arListe').querySelectorAll('.ar').forEach(b => b.onclick = () => { const r = lireArch().find(x => x.id === b.dataset.id); if (r) arLire(r); });
 }
 async function partagerFic(f){
-  if (navigator.canShare && navigator.canShare({files: [f]})){
+  if (!dossierActif() && navigator.canShare && navigator.canShare({files: [f]})){
     try { await navigator.share({files: [f], title: 'Ronde compteurs EDVII', text: f.name}); return; } catch(e){ if (e.name === 'AbortError') return; }
   }
   telecharger(f);
@@ -1092,7 +1140,7 @@ async function partagerPDF(ids, nom){
   if (!ids.length){ alert('Aucune anomalie enregistrée. Utilise la bulle 💬 d\'un compteur pour en créer une.'); return; }
   let fichier;
   try { fichier = new File([await construirePDF(ids)], nom, {type: 'application/pdf'}); } catch(e){ alert('Le PDF n\'a pas pu être créé.'); return; }
-  if (navigator.canShare && navigator.canShare({files: [fichier]})){
+  if (!dossierActif() && navigator.canShare && navigator.canShare({files: [fichier]})){
     try { await navigator.share({files: [fichier], title: 'Rapport d\'anomalies EDVII'}); return; } catch(e){ if (e.name === 'AbortError') return; }
   }
   telecharger(fichier);
@@ -1300,7 +1348,7 @@ function admPdfConso(opt){
   if (opt) livrer(fic); else admDeposer(fic);
 }
 async function livrer(f){
-  if (navigator.canShare && navigator.canShare({files: [f]})){ try { await navigator.share({files: [f], title: 'Rapport de consommations EDVII'}); return; } catch(e){ if (e.name === 'AbortError') return; } }
+  if (!dossierActif() && navigator.canShare && navigator.canShare({files: [f]})){ try { await navigator.share({files: [f], title: 'Rapport de consommations EDVII'}); return; } catch(e){ if (e.name === 'AbortError') return; } }
   telecharger(f);
 }
 function admFermer(){ admEl.classList.remove('on'); }
