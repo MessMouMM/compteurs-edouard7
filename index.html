@@ -62,13 +62,13 @@ h1 small{display:block;font-weight:500;font-size:12px;opacity:.8;letter-spacing:
 #dlgArchive .ar-c span{opacity:.85;font-size:13px}
 #dlgArchive .ar-note{margin-top:3px;font-size:12px;color:#ffd24a}
 #dlgArchive [hidden]{display:none}
-#btnAdmin,#btnSauv{height:40px;border:0;border-radius:10px;padding:0 12px;font-size:14px;background:rgba(255,255,255,.18);color:#fff;font-weight:600}
-#btnAdmin{display:grid;grid-template-columns:auto auto;column-gap:8px;align-items:center;text-align:left;line-height:1.15;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
-#btnAdmin[hidden]{display:none}
-#btnAdmin svg{grid-row:1/3;width:16px;height:16px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-#btnAdmin span{grid-column:2;font-size:12.5px;font-weight:700;letter-spacing:.02em}
-#btnAdmin small{grid-column:2;font-size:10.5px;font-weight:500;opacity:.78}
-#btnAdmin small:empty{display:none}
+#btnAdmin,#btnTech,#btnSauv{height:40px;border:0;border-radius:10px;padding:0 12px;font-size:14px;background:rgba(255,255,255,.18);color:#fff;font-weight:600}
+#btnAdmin,#btnTech{display:grid;grid-template-columns:auto auto;column-gap:8px;align-items:center;text-align:left;line-height:1.15;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
+#btnAdmin,#btnTech[hidden]{display:none}
+#btnAdmin,#btnTech svg{grid-row:1/3;width:16px;height:16px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#btnAdmin,#btnTech span{grid-column:2;font-size:12.5px;font-weight:700;letter-spacing:.02em}
+#btnAdmin,#btnTech small{grid-column:2;font-size:10.5px;font-weight:500;opacity:.78}
+#btnAdmin,#btnTech small:empty{display:none}
 #btnSauv{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.02em}
 #btnSauv.sy-ok{background:rgba(255,255,255,.08);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
 #btnSauv.sy-att{background:#fff4cf;color:#6b4a00;box-shadow:inset 0 0 0 1.5px #f0c24b}
@@ -176,6 +176,13 @@ td:first-child{font-weight:700}
 .bulle.on{background:#e0a030;box-shadow:0 2px 6px rgba(154,91,0,.4)}.bulle.on small{color:#7a4a00;border-color:#e0a030}
 .bulle.urgent{background:var(--err);box-shadow:0 2px 6px rgba(180,35,24,.4)}.bulle.urgent small{color:var(--err);border-color:var(--err)}
 .bulle i{position:absolute;top:-7px;right:-7px;min-width:22px;height:22px;border-radius:11px;background:#fff;color:var(--ink);border:1.5px solid var(--ink);font:700 12px/19px system-ui;text-align:center;font-style:normal}
+#dlgAvert{border:2px solid #d92d20;border-radius:18px;padding:20px;max-width:440px;width:92%;background:#fff;color:#1d2939}
+#dlgAvert h3{margin:0 0 8px;color:#d92d20;font-size:18px}
+#dlgAvert p{margin:6px 0;font-size:15px;line-height:1.4}
+#dlgAvert .rouge{color:#b42318;font-weight:700}
+#dlgAvert .bt{display:flex;gap:10px;margin-top:16px}
+#dlgAvert .bt button{flex:1;height:46px;border-radius:999px;border:1px solid #98a2b3;background:#fff;font-size:15px;font-weight:700}
+#dlgAvert .bt .danger{background:#d92d20;border-color:#d92d20;color:#fff}
 #dlgNote{border:0;border-radius:14px;padding:18px;max-width:520px;width:94%;max-height:92vh}
 #dlgNote::backdrop{background:rgba(0,0,0,.45)}
 #dlgNote h2{margin:0 0 4px;font-size:18px;padding-right:56px}
@@ -207,7 +214,7 @@ td:first-child{font-weight:700}
     <div class="marque"><span class="logo"><img src="logo-edouard7.png" alt="Édouard VII"></span><h1>Relevés compteurs<small>EDVII</small></h1>
       <div class="trio" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></span></div></div>
     <span class="logo noir"><img src="logo-vinci-facilities.png" alt="Vinci Facilities"></span>
-    <div class="droite"><button id="btnAdmin" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.2-2.9 7.7-7 9.5-4.1-1.8-7-5.3-7-9.5V6z"/><path d="M9 12l2.2 2.2L15.2 10"/></svg><span>Admin</span><small id="adminNom"></small></button><button id="btnSauv" type="button" class="sy-ok"><span>Enregistré</span></button><label class="date">Date du relevé <input type="date" id="date"></label></div>
+    <div class="droite"><button id="btnTech" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H5v16h4"/><path d="M16 8l4 4-4 4"/><path d="M20 12H9"/></svg><span>Technicien</span><small>Se déconnecter</small></button><button id="btnAdmin" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.2-2.9 7.7-7 9.5-4.1-1.8-7-5.3-7-9.5V6z"/><path d="M9 12l2.2 2.2L15.2 10"/></svg><span>Admin</span><small id="adminNom"></small></button><button id="btnSauv" type="button" class="sy-ok"><span>Enregistré</span></button><label class="date">Date du relevé <input type="date" id="date"></label></div>
   </div>
   <div class="conso" id="conso"></div>
 </header>
@@ -241,6 +248,11 @@ td:first-child{font-weight:700}
   </section>
   <div class="bas"><button id="effacer">Effacer toute ma saisie</button></div>
 </main>
+<dialog id="dlgAvert">
+  <h3>⚠ Ronde incomplète</h3>
+  <div id="avertTexte"></div>
+  <div class="bt"><button type="button" id="avertRetour">Continuer les relevés</button><button type="button" id="avertOk" class="danger">Clôturer quand même</button></div>
+</dialog>
 <dialog id="dlgNote">
   <button id="noteCroix" type="button" class="croix" aria-label="Fermer">✕</button>
   <h2 id="noteTitre"></h2>
@@ -585,10 +597,6 @@ function construireXlsx(lst){
 function preparer(){
   if (!modele){ alert('Le modèle d\'export n\'est pas chargé. Réessaie dans un instant.'); return null; }
   if (!document.getElementById('interv').value){ alert('Indique d\'abord le nom de l\'intervenant.'); document.getElementById('interv').focus(); return null; }
-  let total = 0, faits = 0, pb = 0;
-  for (const c of compteurs) for (const i of c.index){ total++; const s = etat(c, i); if (s.traite) faits++; if (s.probleme) pb++; }
-  if (pb && !confirm(pb + ' index ont une alerte non confirmée. Exporter quand même ?')) return null;
-  if (total - faits && !confirm((total - faits) + ' index ne sont pas relevés (cellules vides dans le fichier). Exporter quand même ?')) return null;
   const nom = 'releve-ed7_' + brouillon.date + '.xlsx';
   copie(true);
   return new File([construireXlsx()], nom, {type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
@@ -691,10 +699,23 @@ function ecrireArch(l){
 }
 function majBtnArch(){ const n = lireArch().length; document.getElementById('nArch').textContent = n ? ' (' + n + ')' : ''; }
 function archiver(r){ ecrireArch(lireArch().filter(x => x.id !== r.id).concat([{id: r.id, date: r.date, interv: r.interv, t: r.t, n: nbSaisies({v: r.v}), v: r.v, notes: r.notes}])); }
-function cloturer(){
+function avertissementRonde(){
+  let total = 0, faits = 0, pb = 0, cm = 0;
+  for (const c of compteurs){ let m = false; for (const i of c.index){ total++; const e = etat(c, i); if (e.traite) faits++; else m = true; if (e.probleme) pb++; } if (m) cm++; }
+  if (!(total - faits) && !pb) return Promise.resolve(true);
+  let h = '';
+  if (total - faits) h += '<p class="rouge">Il manque ' + (total - faits) + ' index (' + cm + ' compteur' + (cm > 1 ? 's' : '') + ' sur ' + compteurs.length + ').</p><p>Si vous validez, l\'Excel et le PDF générés n\'auront pas toutes les informations requises : ces valeurs resteront vides.</p>';
+  if (pb) h += '<p class="rouge">' + pb + ' valeur' + (pb > 1 ? 's ont' : ' a') + ' une alerte non confirmée.</p>';
+  $r('avertTexte').innerHTML = h;
+  const d = $r('dlgAvert');
+  return new Promise(ok => { $r('avertOk').onclick = () => { d.close(); ok(true); }; $r('avertRetour').onclick = () => { d.close(); ok(false); }; d.oncancel = () => ok(false); d.showModal(); });
+}
+async function cloturer(){
   if (brouillon.cloture) return;
   if (!confirm('Clôturer la ronde ? Les relevés seront figés et l\'Excel et le PDF seront enregistrés sur la tablette.')) return;
   if (!preparer()) return;
+  if (!(await avertissementRonde())) return;
+  if (brouillon.cloture) return;
   const t = Date.now();
   brouillon.cloture = {t, id: brouillon.date + '_' + t, interv: document.getElementById('interv').value};
   sauver(); majCloture();
@@ -1095,6 +1116,7 @@ let role = null;
 function appliquerRole(r){
   role = r; document.getElementById('accueil').style.display = r ? 'none' : 'block';
   document.getElementById('btnAdmin').hidden = r !== 'admin' && r !== 'visiteur';
+  document.getElementById('btnTech').hidden = r !== 'tech';
   try { document.getElementById('adminNom').textContent = (r === 'admin' || r === 'visiteur') ? (sessionStorage.getItem('releve-ed7-nom') || '') : ''; } catch(e){}
   majCloture();
   if ((r === 'admin' || r === 'visiteur') && compteurs.length) chargerHistorique().then(() => { initDate(); afficher(); });
@@ -1292,7 +1314,9 @@ $a('btnAdmin').onclick = () => {
   pan.style.left = Math.max(8, r.left - pan.offsetWidth - 4) + 'px';
 };
 $a('admFermer').onclick = admFermer; admEl.querySelector('.a-fond').onclick = admFermer;
-$a('admSortir').onclick = () => { try { sessionStorage.removeItem('releve-ed7-role'); sessionStorage.removeItem('releve-ed7-nom'); } catch(e){} admFermer(); appliquerRole(null); $a('accueil').contentWindow.location.reload(); };
+function sortirSession(){ try { sessionStorage.removeItem('releve-ed7-role'); sessionStorage.removeItem('releve-ed7-nom'); } catch(e){} admFermer(); appliquerRole(null); $a('accueil').contentWindow.location.reload(); }
+$a('admSortir').onclick = sortirSession;
+$a('btnTech').onclick = () => { if (confirm('Se déconnecter et revenir à la page de garde ? Ta saisie reste enregistrée sur la tablette.')) sortirSession(); };
 
 const dlg = document.getElementById('dlgSauv');
 function ouvrirSauv(){
