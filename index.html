@@ -638,7 +638,10 @@ document.getElementById('btnDossier').onclick = async () => {
   } catch(e){ if (e.name !== 'AbortError') alert('Dossier : ' + e.message); }
 };
 async function ecrireDossier(f){
-  const fh = await dirCible.getFileHandle(f.name, {create: true});
+  // Un sous-dossier par mois (ex. 2026-12), d'après la date du nom du fichier ; sans date, dans le dossier choisi
+  const m = (f.name.match(/(\d{4}-\d{2})-\d{2}/) || [])[1];
+  const dossier = m ? await dirCible.getDirectoryHandle(m, {create: true}) : dirCible;
+  const fh = await dossier.getFileHandle(f.name, {create: true});
   const w = await fh.createWritable(); await w.write(f); await w.close();
 }
 function telechargerNavigateur(fichier){
