@@ -53,6 +53,8 @@ h1 small{display:block;font-weight:500;font-size:12px;opacity:.8;letter-spacing:
 #dlgArchive .ar{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;text-align:left;border-radius:18px;border:1px solid rgba(255,255,255,.22);background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.03));color:#fff;padding:12px 14px;margin-top:8px}
 #dlgArchive .ar b{font-size:16px}
 #dlgArchive .ar small{display:block;font-size:12px;opacity:.7;margin-top:2px}
+#dlgArchive .ar-fic{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:6px 2px;border-bottom:1px solid rgba(255,255,255,.12)}
+#dlgArchive .ar-fic .ar-act{margin:0}
 #dlgArchive .ar-act{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
 #dlgArchive .ar-act button{height:34px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font-size:13px;font-weight:600}
 #dlgArchive .ar-c{padding:8px 4px;border-top:1px solid rgba(255,255,255,.14);font-size:14px}
@@ -218,6 +220,7 @@ td:first-child{font-weight:700}
 </div>
 <main>
   <p class="count" id="count"></p>
+  <div id="barAno" hidden style="margin:0 12px 10px"><button id="rapportPdf" type="button" class="primaire">📄 Rapport d'anomalies (PDF)</button></div>
   <div id="histVerr" hidden style="margin:10px 12px;padding:10px 14px;border-radius:12px;background:#fff4cf;color:#6b4a00;font-size:14px">Historique verrouillé sur cet appareil : un administrateur ou un visiteur doit se connecter une fois avec son mot de passe.</div>
   <div id="cloBar" hidden>
     <div><b>🔒 Ronde clôturée</b><small id="cloInfo"></small></div>
@@ -233,14 +236,8 @@ td:first-child{font-weight:700}
     <button id="cloturer" type="button" class="primaire">🔒 Clôturer la ronde</button>
     <p class="aide" style="margin-bottom:14px">Fige les relevés et enregistre l'Excel et le PDF sur la tablette. Seul un administrateur peut rouvrir une ronde clôturée.</p>
     <button id="btnArchive" type="button" style="margin-bottom:14px">📁 Rondes terminées<span id="nArch"></span></button>
-    <div class="deux" style="margin:0 0 12px"><button id="rapportPdf" type="button">📄 Rapport d'anomalies (PDF)</button><button id="consoPdf" type="button">📈 Rapport de consommations (PDF)</button></div>
-    <label class="champ">Destinataires du mail (séparés par une virgule)
-      <input id="dest" type="text" inputmode="email" placeholder="prenom.nom@exemple.fr, autre@exemple.fr">
-    </label>
-    <button id="exporter" class="primaire">Partager le fichier Excel</button>
-    <p class="aide">Ouvre le menu de la tablette avec le fichier joint : Mail, Outlook, WhatsApp, Teams, Drive, AirDrop, etc. Même format que l'export Teepee.</p>
-    <div class="deux"><button id="telecharger" type="button">⬇ Télécharger le fichier</button><button id="mailer" type="button">✉ Mail pré-rempli</button></div>
-    <p class="aide">« Mail pré-rempli » télécharge le fichier puis ouvre ton application mail avec les destinataires et l'objet déjà remplis : il reste à joindre le fichier.</p>
+    <button id="exporter" class="primaire">Partager</button>
+    <p class="aide">Ouvre le dossier du mois de la ronde dans « Rondes terminées » : on choisit l'Excel, le PDF ou le .json, puis Partager ou Télécharger.</p>
   </section>
   <div class="bas"><button id="effacer">Effacer toute ma saisie</button></div>
 </main>
@@ -601,27 +598,7 @@ function telecharger(fichier){
   a.href = URL.createObjectURL(fichier); a.download = fichier.name; document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 3000);
 }
-async function exporter(){
-  const fichier = preparer(); if (!fichier) return;
-  if (navigator.canShare && navigator.canShare({files:[fichier]})){
-    try { await navigator.share({files:[fichier], title:'Relevés compteurs EDVII', text:'Relevé des compteurs du ' + brouillon.date}); return; } catch(e){ if (e.name === 'AbortError') return; }
-  }
-  telecharger(fichier);
-}
-const champDest = document.getElementById('dest');
-champDest.value = localStorage.getItem('releve-ed7-dest') || '';
-champDest.onchange = () => localStorage.setItem('releve-ed7-dest', champDest.value.trim());
-document.getElementById('telecharger').onclick = () => { const f = preparer(); if (f) telecharger(f); };
-document.getElementById('mailer').onclick = () => {
-  const f = preparer(); if (!f) return;
-  telecharger(f);
-  const dest = champDest.value.split(/[,;\s]+/).filter(Boolean).join(',');
-  const interv = document.getElementById('interv').value;
-  const sujet = 'Relevés compteurs EDVII du ' + brouillon.date.split('-').reverse().join('/');
-  const corps = 'Bonjour,\n\nVeuillez trouver ci-joint le relevé des compteurs EDVII du ' + brouillon.date.split('-').reverse().join('/') + '.\n\nRelevé effectué par : ' + interv + '\n\n(Joindre le fichier ' + f.name + ' téléchargé sur la tablette.)';
-  setTimeout(() => { location.href = 'mailto:' + dest + '?subject=' + encodeURIComponent(sujet) + '&body=' + encodeURIComponent(corps); }, 600);
-};
-document.getElementById('exporter').onclick = exporter;
+document.getElementById('exporter').onclick = () => { arMois(brouillon.date.slice(0, 7)); dlgA.showModal(); };
 function listeIntervenants(noms, choisi){
   const sel = document.getElementById('interv');
   const tous = noms.slice(); if (choisi && !tous.includes(choisi)) tous.push(choisi);
@@ -660,6 +637,7 @@ function afficher(){
     if (filtreStatut === 'verifier') return c.index.some(i => etat(c, i).probleme);
     return true;
   });
+  document.getElementById('barAno').hidden = filtreStatut !== 'anomalie';
   document.getElementById('count').textContent = liste.length + ' compteur' + (liste.length > 1 ? 's' : '');
   const zone = document.getElementById('list');
   zone.innerHTML = '';
@@ -733,22 +711,40 @@ document.getElementById('cloRouvrir').onclick = () => {
 };
 
 const dlgA = document.getElementById('dlgArchive'), $r = i => document.getElementById(i);
-let arCourante = null;
+let arCourante = null, arMoisCourant = null;
+const nomMois = m => { const t = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'][Number(m.slice(5, 7)) - 1] + ' ' + m.slice(0, 4); return t.charAt(0).toUpperCase() + t.slice(1); };
 function arListe(){
-  arCourante = null;
+  arCourante = null; arMoisCourant = null;
   $r('arTitre').textContent = 'Rondes terminées'; $r('arSous').textContent = 'Archive de la tablette';
   $r('arRetour').hidden = true; $r('arLecture').hidden = true; $r('arListe').hidden = false;
-  const l = lireArch();
-  $r('arListe').innerHTML = '<div class="s-btns"><button id="arImport" type="button"><b>Ouvrir un fichier de ronde</b><small>Relire une ronde enregistrée plus tôt (fichier .json)</small></button></div><div class="a-sec">' + (l.length ? 'Rondes de la tablette' : 'Aucune ronde terminée') + '</div>' +
-    l.map(r => '<button type="button" class="ar" data-id="' + esc(r.id) + '"><span><b>' + dFr(r.date) + '</b><small>' + esc(r.interv || 'Intervenant non indiqué') + ' · ' + r.n + ' valeur(s)</small></span><span>›</span></button>').join('');
+  const l = lireArch(), mois = {};
+  l.forEach(r => { const m = r.date.slice(0, 7); mois[m] = (mois[m] || 0) + 1; });
+  $r('arListe').innerHTML = '<div class="s-btns"><button id="arImport" type="button"><b>Ouvrir un fichier de ronde</b><small>Relire une ronde enregistrée plus tôt (fichier .json)</small></button></div><div class="a-sec">' + (l.length ? 'Dossiers par mois' : 'Aucune ronde terminée') + '</div>' +
+    Object.keys(mois).sort().reverse().map(m => '<button type="button" class="ar mois" data-m="' + m + '"><span><b>📁 ' + nomMois(m) + '</b><small>' + mois[m] + ' ronde(s)</small></span><span>›</span></button>').join('');
   $r('arImport').onclick = () => $r('arFichier').click();
+  $r('arListe').querySelectorAll('.mois').forEach(b => b.onclick = () => arMois(b.dataset.m));
+}
+function arMois(m){
+  arCourante = null; arMoisCourant = m;
+  $r('arTitre').textContent = nomMois(m); $r('arSous').textContent = 'Dossier du mois';
+  $r('arRetour').hidden = false; $r('arLecture').hidden = true; $r('arListe').hidden = false;
+  const l = lireArch().filter(r => r.date.slice(0, 7) === m);
+  $r('arListe').innerHTML = '<div class="a-sec">' + (l.length ? 'Rondes du mois' : 'Aucune ronde ce mois-ci : clôture d\'abord la ronde') + '</div>' +
+    l.map(r => '<button type="button" class="ar" data-id="' + esc(r.id) + '"><span><b>' + dFr(r.date) + '</b><small>' + esc(r.interv || 'Intervenant non indiqué') + ' · ' + r.n + ' valeur(s)</small></span><span>›</span></button>').join('');
   $r('arListe').querySelectorAll('.ar').forEach(b => b.onclick = () => { const r = lireArch().find(x => x.id === b.dataset.id); if (r) arLire(r); });
 }
+async function partagerFic(f){
+  if (navigator.canShare && navigator.canShare({files: [f]})){
+    try { await navigator.share({files: [f], title: 'Ronde compteurs EDVII', text: f.name}); return; } catch(e){ if (e.name === 'AbortError') return; }
+  }
+  telecharger(f);
+}
 function arLire(r){
-  arCourante = r;
+  arCourante = r; arMoisCourant = r.date.slice(0, 7);
   $r('arTitre').textContent = 'Ronde du ' + dFr(r.date); $r('arSous').textContent = (r.interv || 'Intervenant non indiqué') + ' · ' + r.n + ' valeur(s)';
   $r('arRetour').hidden = false; $r('arListe').hidden = true; $r('arLecture').hidden = false;
-  let zone = '', h = '<div class="ar-act"><button type="button" data-a="xlsx">Excel</button><button type="button" data-a="pdf">PDF</button><button type="button" data-a="json">Fichier .json</button><button type="button" data-a="part">Partager</button>' + (role === 'admin' ? '<button type="button" data-a="sup">Supprimer</button>' : '') + '</div>';
+  const ligne = (k, nom) => '<div class="ar-fic"><b>' + nom + '</b><span class="ar-act"><button type="button" data-a="p" data-k="' + k + '">Partager</button><button type="button" data-a="d" data-k="' + k + '">Télécharger</button></span></div>';
+  let zone = '', h = '<div class="a-sec">Fichiers de la ronde</div>' + ligne('xlsx', '📊 Excel') + ligne('pdf', '📄 PDF') + ligne('json', '🗂 Fichier .json (souche)') + (role === 'admin' ? '<div class="ar-act"><button type="button" data-a="sup">Supprimer cette ronde</button></div>' : '');
   compteurs.filter(c => c.index.some(i => r.v[cle(c, i)])).sort((a, b) => batiment(a).localeCompare(batiment(b), 'fr')).forEach(c => {
     if (batiment(c) !== zone){ zone = batiment(c); h += '<div class="a-sec">' + esc(zone) + '</div>'; }
     const v = c.index.map(i => { const e = r.v[cle(c, i)]; return e ? esc(i.libelle) + ' = ' + (e.hs ? 'HS' : esc(e.v) + ' ' + esc(c.unite)) : null; }).filter(Boolean).join(' · ');
@@ -757,12 +753,10 @@ function arLire(r){
   });
   $r('arLecture').innerHTML = h;
   $r('arLecture').querySelectorAll('[data-a]').forEach(b => b.onclick = async () => {
-    const a = b.dataset.a;
-    if (a === 'xlsx') telecharger(xlsxDe(r));
-    else if (a === 'pdf') telecharger(pdfDe(r));
-    else if (a === 'json') telecharger(await jsonDe(r));
-    else if (a === 'part') partagerDe(r);
-    else if (a === 'sup' && confirm('Supprimer cette ronde de la tablette ? Vérifie que tes fichiers sont bien enregistrés.')){ ecrireArch(lireArch().filter(x => x.id !== r.id)); arListe(); }
+    const a = b.dataset.a, k = b.dataset.k;
+    if (a === 'sup'){ if (confirm('Supprimer cette ronde de la tablette ? Vérifie que tes fichiers sont bien enregistrés.')){ ecrireArch(lireArch().filter(x => x.id !== r.id)); arListe(); } return; }
+    const f = k === 'xlsx' ? xlsxDe(r) : k === 'pdf' ? pdfDe(r) : await jsonDe(r);
+    if (a === 'p') partagerFic(f); else telecharger(f);
   });
 }
 async function arImporter(fic){
@@ -774,7 +768,7 @@ async function arImporter(fic){
 }
 $r('btnArchive').onclick = () => { arListe(); dlgA.showModal(); };
 $r('arFermer').onclick = () => dlgA.close();
-$r('arRetour').onclick = arListe;
+$r('arRetour').onclick = () => { if (arCourante && arMoisCourant) arMois(arMoisCourant); else arListe(); };
 $r('arFichier').onchange = e => { const f = e.target.files[0]; e.target.value = ''; if (f) arImporter(f); };
 
 function surChangement(r, mutation){
@@ -1287,12 +1281,6 @@ async function livrer(f){
   if (navigator.canShare && navigator.canShare({files: [f]})){ try { await navigator.share({files: [f], title: 'Rapport de consommations EDVII'}); return; } catch(e){ if (e.name === 'AbortError') return; } }
   telecharger(f);
 }
-document.getElementById('consoPdf').onclick = () => {
-  const S = {};
-  releves.forEach(r => { const o = S[r.date] = {interv: '', v: {}}; for (const id in r.valeurs) for (const lb in r.valeurs[id]) o.v[id + '|' + lb] = {v: String(r.valeurs[id][lb])}; });
-  if (nbSaisies(brouillon)) S[brouillon.date] = {interv: '', v: brouillon.v};
-  admPdfConso({S, dp: Object.keys(S).sort().slice(-6)});
-};
 function admFermer(){ admEl.classList.remove('on'); }
 $a('admMois').onchange = admMoisChoisi; $a('admDu').onchange = $a('admAu').onchange = admInfo;
 $a('admXls').onclick = admExcel; $a('admPdfR').onclick = admPdfReleves; $a('admPdfC').onclick = admPdfConso;
